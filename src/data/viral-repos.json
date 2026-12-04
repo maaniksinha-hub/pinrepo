@@ -1,15 +1,38 @@
 {
-  "updatedAt": "2026-12-04T09:27:03.645Z",
+  "updatedAt": "2026-12-04T20:10:48.606Z",
   "source": "github-search-velocity",
   "repos": [
+    {
+      "id": "viral-1482049523",
+      "name": "dictator-win",
+      "owner": "sarvarbekabdupattoyev",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "language": "Python",
+      "stars": 750,
+      "updatedAt": 1796387562000,
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ],
+      "cover": "/covers/viral-sarvarbekabdupattoyev-dictator-win.webp",
+      "sfx": "RISE!!",
+      "height": "tall",
+      "godMode": "Going viral (~552★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
     {
       "id": "viral-1481116531",
       "name": "forma",
       "owner": "wrong-nebula",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 6298,
-      "updatedAt": 1796376087000,
+      "stars": 7441,
+      "updatedAt": 1796409570000,
       "topics": [
         "3d",
         "3mf",
@@ -20,7 +43,7 @@
       "cover": "/covers/viral-wrong-nebula-forma.webp",
       "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~3846★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~3569★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-03T14:17:01.719Z",
       "htmlUrl": "https://github.com/wrong-nebula/forma"
@@ -31,16 +54,16 @@
       "owner": "luka0x12",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
-      "stars": 967,
+      "stars": 1330,
       "updatedAt": 1796330672000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-luka0x12-lyra.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~635★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~675★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-03T14:17:01.719Z",
       "htmlUrl": "https://github.com/luka0x12/Lyra"
@@ -51,7 +74,7 @@
       "owner": "Futureppo",
       "description": "去你妈的限速，百度网盘不限速下载！",
       "language": "Go",
-      "stars": 887,
+      "stars": 938,
       "updatedAt": 1796303057000,
       "topics": [
         "baidu",
@@ -61,9 +84,9 @@
         "baidunetdisk"
       ],
       "cover": "/covers/viral-futureppo-fuck-baidunetdisk.webp",
-      "sfx": "FIRE!",
+      "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~227★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~216★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-03T14:17:01.719Z",
       "htmlUrl": "https://github.com/Futureppo/fuck_baidunetdisk"
@@ -72,10 +95,10 @@
       "id": "viral-1482299968",
       "name": "g1-multiline-research",
       "owner": "RX-003",
-      "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
-      "language": "Shell",
-      "stars": 567,
-      "updatedAt": 1796376326000,
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
+      "stars": 722,
+      "updatedAt": 1796377003000,
       "topics": [
         "trending",
         "github"
@@ -89,12 +112,52 @@
       "htmlUrl": "https://github.com/RX-003/g1-multiline-research"
     },
     {
+      "id": "viral-1483184272",
+      "name": "vibeOS",
+      "owner": "DimitriFourny",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "language": "Rust",
+      "stars": 277,
+      "updatedAt": 1796370105000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-dimitrifourny-vibeos.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~532★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/DimitriFourny/vibeOS"
+    },
+    {
+      "id": "viral-1482853152",
+      "name": "pixelcore",
+      "owner": "xikhar",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 220,
+      "updatedAt": 1796346382000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-xikhar-pixelcore.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~273★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/xikhar/pixelcore"
+    },
+    {
       "id": "viral-1476831209",
       "name": "LPZ-Framegen",
       "owner": "Lilpez",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "language": "C",
-      "stars": 522,
+      "stars": 536,
       "updatedAt": 1796323440000,
       "topics": [
         "60fps",
@@ -117,7 +180,7 @@
       "owner": "matheusmongarde",
       "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "language": "JavaScript",
-      "stars": 329,
+      "stars": 347,
       "updatedAt": 1796319091000,
       "topics": [
         "ai-agents",
@@ -135,6 +198,29 @@
       "htmlUrl": "https://github.com/matheusmongarde/zapflow"
     },
     {
+      "id": "viral-1482827461",
+      "name": "freellmapi-hub",
+      "owner": "ForceCarpenterHearth",
+      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "language": "Unknown",
+      "stars": 213,
+      "updatedAt": 1796345823000,
+      "topics": [
+        "ai-gateway",
+        "api-gateway",
+        "fork",
+        "free-llm",
+        "llm"
+      ],
+      "cover": "/covers/viral-forcecarpenterhearth-freellmapi-hub.webp",
+      "sfx": "ZOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~257★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T09:27:03.645Z",
+      "htmlUrl": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+    },
+    {
       "id": "viral-1482827428",
       "name": "Claude-BugHunter-Lite",
       "owner": "AvalancheTurkey",
@@ -150,9 +236,9 @@
         "fork"
       ],
       "cover": "/covers/viral-avalancheturkey-claude-bughunter-lite.webp",
-      "sfx": "FIRE!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~253★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite"
@@ -173,9 +259,9 @@
         "hyperframes"
       ],
       "cover": "/covers/viral-spymcconnector-hyperframes-studio-plus.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~253★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/Spymcconnector/hyperframes-studio-plus"
@@ -196,35 +282,12 @@
         "llm"
       ],
       "cover": "/covers/viral-scarletdonorhovel-kiri-agent-extended.webp",
-      "sfx": "BANG!",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~253★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/scarletdonorhovel/kiri-agent-extended"
-    },
-    {
-      "id": "viral-1482827461",
-      "name": "freellmapi-hub",
-      "owner": "ForceCarpenterHearth",
-      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "language": "Unknown",
-      "stars": 210,
-      "updatedAt": 1796345823000,
-      "topics": [
-        "ai-gateway",
-        "api-gateway",
-        "fork",
-        "free-llm",
-        "llm"
-      ],
-      "cover": "/covers/viral-forcecarpenterhearth-freellmapi-hub.webp",
-      "sfx": "VIRAL!!",
-      "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-04T09:27:03.645Z",
-      "htmlUrl": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
     },
     {
       "id": "viral-1482827524",
@@ -242,9 +305,9 @@
         "developer-tools"
       ],
       "cover": "/covers/viral-citychampionboutique-orca-community.webp",
-      "sfx": "RISE!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~253★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/CityChampionBoutique/orca-community"
@@ -265,12 +328,35 @@
         "fork"
       ],
       "cover": "/covers/viral-brickpigeonport-localsend-connect.webp",
-      "sfx": "BOOM!!",
+      "sfx": "VIRAL!!",
       "height": "tall",
-      "godMode": "Going viral (~420★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~253★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/brickpigeonport/LocalSend-Connect"
+    },
+    {
+      "id": "viral-1483635613",
+      "name": ".github",
+      "owner": "GTA-Vl-Port-PC",
+      "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+      "language": "Unknown",
+      "stars": 209,
+      "updatedAt": 1796396486000,
+      "topics": [
+        "cyberleak-launcher",
+        "game-software",
+        "grand-theft-auto-v",
+        "gta",
+        "gta-six-pc"
+      ],
+      "cover": "/covers/viral-gta-vl-port-pc-github.webp",
+      "sfx": "ZOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~418★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/GTA-Vl-Port-PC/.github"
     },
     {
       "id": "viral-1482827639",
@@ -288,9 +374,9 @@
         "cross-platform"
       ],
       "cover": "/covers/viral-beingmogutter-t3code-extended.webp",
-      "sfx": "HOT!!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~416★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~251★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/Beingmogutter/t3code-extended"
@@ -311,9 +397,9 @@
         "gta-vi"
       ],
       "cover": "/covers/viral-sailmakersave-portwatch-vi-toolkit.webp",
-      "sfx": "FIRE!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~416★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~251★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/SailmakerSave/portwatch-vi-toolkit"
@@ -324,7 +410,7 @@
       "owner": "Boltdiaqueduct",
       "description": "Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with bundled models.",
       "language": "Unknown",
-      "stars": 207,
+      "stars": 208,
       "updatedAt": 1796370934000,
       "topics": [
         "ai-audio",
@@ -334,12 +420,58 @@
         "fork"
       ],
       "cover": "/covers/viral-boltdiaqueduct-voicestudio-local.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~414★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~251★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-04T09:27:03.645Z",
       "htmlUrl": "https://github.com/Boltdiaqueduct/VoiceStudio-Local"
+    },
+    {
+      "id": "viral-1483664307",
+      "name": "blender-ai-mcp-addon",
+      "owner": "okimesem1983",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "language": "Unknown",
+      "stars": 130,
+      "updatedAt": 1796397572000,
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai"
+      ],
+      "cover": "/covers/viral-okimesem1983-blender-ai-mcp-addon.webp",
+      "sfx": "FIRE!",
+      "height": "tall",
+      "godMode": "Going viral (~260★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "id": "viral-1483645702",
+      "name": "mit-institute-free-ai-api",
+      "owner": "rinbayconra1977",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "language": "Unknown",
+      "stars": 121,
+      "updatedAt": 1796397339000,
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot"
+      ],
+      "cover": "/covers/viral-rinbayconra1977-mit-institute-free-ai-api.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~242★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-04T20:10:48.606Z",
+      "htmlUrl": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
     },
     {
       "id": "viral-1480470275",
@@ -360,49 +492,6 @@
       "viral": true,
       "spottedAt": "2026-12-03T14:17:01.719Z",
       "htmlUrl": "https://github.com/kasonye/browser-pilot"
-    },
-    {
-      "id": "viral-1480956076",
-      "name": "marble-drop-mv",
-      "owner": "GordenSun",
-      "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
-      "language": "JavaScript",
-      "stars": 161,
-      "updatedAt": 1796289310000,
-      "topics": [
-        "ai-agent-skill",
-        "lyrics",
-        "music-visualizer",
-        "threejs",
-        "video-generation"
-      ],
-      "cover": "/covers/viral-gordensun-marble-drop-mv.webp",
-      "sfx": "ZOOM!!",
-      "height": "medium",
-      "godMode": "Going viral (~154★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-03T14:17:01.719Z",
-      "htmlUrl": "https://github.com/GordenSun/marble-drop-mv"
-    },
-    {
-      "id": "viral-1480568477",
-      "name": "market-terminal",
-      "owner": "ricky5932TW",
-      "description": "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立記帳艙位管理",
-      "language": "Python",
-      "stars": 161,
-      "updatedAt": 1796287968000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-ricky5932tw-market-terminal.webp",
-      "sfx": "RISE!!",
-      "height": "medium",
-      "godMode": "Going viral (~133★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-03T14:17:01.719Z",
-      "htmlUrl": "https://github.com/ricky5932TW/market-terminal"
     },
     {
       "id": "viral-1481344443",
@@ -474,12 +563,55 @@
       "htmlUrl": "https://github.com/BarrierPupa58/Upscayl"
     },
     {
+      "id": "viral-1480956076",
+      "name": "marble-drop-mv",
+      "owner": "GordenSun",
+      "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
+      "language": "JavaScript",
+      "stars": 165,
+      "updatedAt": 1796289310000,
+      "topics": [
+        "ai-agent-skill",
+        "lyrics",
+        "music-visualizer",
+        "threejs",
+        "video-generation"
+      ],
+      "cover": "/covers/viral-gordensun-marble-drop-mv.webp",
+      "sfx": "ZOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~154★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-03T14:17:01.719Z",
+      "htmlUrl": "https://github.com/GordenSun/marble-drop-mv"
+    },
+    {
+      "id": "viral-1480568477",
+      "name": "market-terminal",
+      "owner": "ricky5932TW",
+      "description": "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立記帳艙位管理",
+      "language": "Python",
+      "stars": 161,
+      "updatedAt": 1796287968000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-ricky5932tw-market-terminal.webp",
+      "sfx": "RISE!!",
+      "height": "medium",
+      "godMode": "Going viral (~133★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-03T14:17:01.719Z",
+      "htmlUrl": "https://github.com/ricky5932TW/market-terminal"
+    },
+    {
       "id": "viral-1468649172",
       "name": "100x-engineer-skill",
       "owner": "DeadInternetStudios",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "language": "JavaScript",
-      "stars": 4121,
+      "stars": 4235,
       "updatedAt": 1796364209000,
       "topics": [
         "agent-skills",
@@ -489,9 +621,9 @@
         "cursor"
       ],
       "cover": "/covers/viral-deadinternetstudios-100x-engineer-skill.webp",
-      "sfx": "VIRAL!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~377★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~372★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-02T09:54:40.932Z",
       "htmlUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill"
@@ -502,16 +634,16 @@
       "owner": "readmet3xt-lab",
       "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested",
       "language": "Rust",
-      "stars": 3435,
+      "stars": 3460,
       "updatedAt": 1796307780000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-readmet3xt-lab-foxhound.webp",
-      "sfx": "HOT!!",
+      "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~458★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~435★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-02T09:54:40.932Z",
       "htmlUrl": "https://github.com/readmet3xt-lab/foxhound"
@@ -522,8 +654,8 @@
       "owner": "qianyiai",
       "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
       "language": "Rust",
-      "stars": 2671,
-      "updatedAt": 1796285256000,
+      "stars": 2695,
+      "updatedAt": 1796395440000,
       "topics": [
         "3d",
         "ai-companion",
@@ -545,7 +677,7 @@
       "owner": "sol1560",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "language": "Rust",
-      "stars": 1854,
+      "stars": 1915,
       "updatedAt": 1796257479000,
       "topics": [
         "browser-extension",
@@ -555,32 +687,12 @@
         "rust"
       ],
       "cover": "/covers/viral-sol1560-captae.webp",
-      "sfx": "HOT!!",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~242★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~236★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-02T09:54:40.932Z",
       "htmlUrl": "https://github.com/sol1560/Captae"
-    },
-    {
-      "id": "viral-1479234983",
-      "name": "uncensored-nsfw-ai-zh",
-      "owner": "paipiange",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "language": "HTML",
-      "stars": 1167,
-      "updatedAt": 1796254502000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-paipiange-uncensored-nsfw-ai-zh.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~402★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-02T09:54:40.932Z",
-      "htmlUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
     },
     {
       "id": "viral-1477388943",
@@ -588,8 +700,8 @@
       "owner": "finiteloop",
       "description": "Truss is a programming language designed for agent-written software",
       "language": "Rust",
-      "stars": 790,
-      "updatedAt": 1796372761000,
+      "stars": 817,
+      "updatedAt": 1796406253000,
       "topics": [
         "trending",
         "github"
@@ -603,21 +715,41 @@
       "htmlUrl": "https://github.com/finiteloop/truss"
     },
     {
+      "id": "viral-1479234983",
+      "name": "uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars": 1210,
+      "updatedAt": 1796254502000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-paipiange-uncensored-nsfw-ai-zh.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~361★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-02T09:54:40.932Z",
+      "htmlUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
       "id": "viral-1466035287",
       "name": "papercraft",
       "owner": "xikhar",
       "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
       "language": "JavaScript",
-      "stars": 2841,
+      "stars": 2892,
       "updatedAt": 1795824270000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-xikhar-papercraft.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~212★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~209★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-02T09:54:40.932Z",
       "htmlUrl": "https://github.com/xikhar/papercraft"
@@ -640,7 +772,7 @@
       "cover": "/covers/viral-wangdev0-ebti.webp",
       "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~312★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~279★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-02T09:54:40.932Z",
       "htmlUrl": "https://github.com/Wangdev0/ebti"
@@ -651,7 +783,7 @@
       "owner": "NebuSec",
       "description": "Honeypots that hack the hacking agent back",
       "language": "Python",
-      "stars": 667,
+      "stars": 766,
       "updatedAt": 1796137366000,
       "topics": [
         "trending",
@@ -671,8 +803,8 @@
       "owner": "4lwayz",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "language": "JavaScript",
-      "stars": 8392,
-      "updatedAt": 1796375585000,
+      "stars": 8438,
+      "updatedAt": 1796413456000,
       "topics": [
         "trending",
         "github"
@@ -680,7 +812,7 @@
       "cover": "/covers/viral-4lwayz-portwatch-vi.webp",
       "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~675★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~656★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-11-30T05:32:37.838Z",
       "htmlUrl": "https://github.com/4lwayz/portwatch-vi"
@@ -691,8 +823,8 @@
       "owner": "EL4CTEO",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "language": "Rust",
-      "stars": 6144,
-      "updatedAt": 1796327269000,
+      "stars": 6420,
+      "updatedAt": 1796390327000,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -701,9 +833,9 @@
         "codex"
       ],
       "cover": "/covers/viral-el4cteo-fast-anything.webp",
-      "sfx": "BOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~481★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~485★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-11-30T17:58:39.124Z",
       "htmlUrl": "https://github.com/EL4CTEO/fast-anything"
@@ -714,8 +846,8 @@
       "owner": "alesha-pro",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "language": "Assembly",
-      "stars": 5651,
-      "updatedAt": 1796312590000,
+      "stars": 5801,
+      "updatedAt": 1796409221000,
       "topics": [
         "assembly",
         "avx2",
@@ -724,9 +856,9 @@
         "machine-learning"
       ],
       "cover": "/covers/viral-alesha-pro-llm-asm.webp",
-      "sfx": "BANG!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~622★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~609★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-11-30T17:58:39.124Z",
       "htmlUrl": "https://github.com/alesha-pro/llm.asm"
@@ -737,8 +869,8 @@
       "owner": "nexu-io",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &",
       "language": "TypeScript",
-      "stars": 5346,
-      "updatedAt": 1796376363000,
+      "stars": 5443,
+      "updatedAt": 1796402674000,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -747,9 +879,9 @@
         "codex"
       ],
       "cover": "/covers/viral-nexu-io-opengame.webp",
-      "sfx": "VIRAL!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~597★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~579★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-11-30T17:58:39.124Z",
       "htmlUrl": "https://github.com/nexu-io/opengame"
@@ -760,8 +892,8 @@
       "owner": "gary23w",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stars": 4447,
-      "updatedAt": 1796347026000,
+      "stars": 4527,
+      "updatedAt": 1796402332000,
       "topics": [
         "ccpa",
         "cli",
@@ -770,9 +902,9 @@
         "gdpr"
       ],
       "cover": "/covers/viral-gary23w-f-ck-data-brokers.webp",
-      "sfx": "RISE!!",
+      "sfx": "VIRAL!!",
       "height": "tall",
-      "godMode": "Going viral (~581★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~559★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-01T08:22:27.698Z",
       "htmlUrl": "https://github.com/gary23w/f-ck_data_brokers"
@@ -783,8 +915,8 @@
       "owner": "Nwflower",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "language": "Go",
-      "stars": 2163,
-      "updatedAt": 1796376348000,
+      "stars": 2277,
+      "updatedAt": 1796414125000,
       "topics": [
         "golang",
         "gpu-acceleration",
@@ -795,7 +927,7 @@
       "cover": "/covers/viral-nwflower-reims-go.webp",
       "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~363★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~356★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-11-30T17:58:39.124Z",
       "htmlUrl": "https://github.com/Nwflower/Reims-Go"
@@ -806,8 +938,8 @@
       "owner": "mocasus",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
       "language": "JavaScript",
-      "stars": 625,
-      "updatedAt": 1796360371000,
+      "stars": 643,
+      "updatedAt": 1796389929000,
       "topics": [
         "accessibility",
         "agent-skills",
@@ -847,29 +979,6 @@
       "htmlUrl": "https://github.com/iamajmeena/neonclipping"
     },
     {
-      "id": "viral-1478182510",
-      "name": "claude-code-cli-studio-x64",
-      "owner": "uplandmiller",
-      "description": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
-      "language": "Python",
-      "stars": 593,
-      "updatedAt": 1796189521000,
-      "topics": [
-        "claude",
-        "claude-code-cli-studio",
-        "cli",
-        "code",
-        "desktop"
-      ],
-      "cover": "/covers/viral-uplandmiller-claude-code-cli-studio-x64.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~291★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T17:58:39.124Z",
-      "htmlUrl": "https://github.com/uplandmiller/claude-code-cli-studio-x64"
-    },
-    {
       "id": "viral-1474588528",
       "name": "waifu2x-image-upscaler-windows",
       "owner": "Red2076-arch",
@@ -891,6 +1000,29 @@
       "viral": true,
       "spottedAt": "2026-12-01T08:22:27.698Z",
       "htmlUrl": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
+    },
+    {
+      "id": "viral-1478182510",
+      "name": "claude-code-cli-studio-x64",
+      "owner": "uplandmiller",
+      "description": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+      "language": "Python",
+      "stars": 593,
+      "updatedAt": 1796189521000,
+      "topics": [
+        "claude",
+        "claude-code-cli-studio",
+        "cli",
+        "code",
+        "desktop"
+      ],
+      "cover": "/covers/viral-uplandmiller-claude-code-cli-studio-x64.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~291★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-11-30T17:58:39.124Z",
+      "htmlUrl": "https://github.com/uplandmiller/claude-code-cli-studio-x64"
     },
     {
       "id": "viral-1476543035",
@@ -937,6 +1069,52 @@
       "viral": true,
       "spottedAt": "2026-12-01T08:22:27.698Z",
       "htmlUrl": "https://github.com/Soren6346/gta4-complete-edition-fixes"
+    },
+    {
+      "id": "viral-1463683138",
+      "name": "agy-fast",
+      "owner": "INK-Q",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "language": "TypeScript",
+      "stars": 3225,
+      "updatedAt": 1796119533000,
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide"
+      ],
+      "cover": "/covers/viral-ink-q-agy-fast.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~244★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-11-29T14:51:24.622Z",
+      "htmlUrl": "https://github.com/INK-Q/agy-fast"
+    },
+    {
+      "id": "viral-1474216799",
+      "name": "glsl-studies",
+      "owner": "gokayfem",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "language": "GLSL",
+      "stars": 1176,
+      "updatedAt": 1796044434000,
+      "topics": [
+        "computer-graphics",
+        "fragment-shader",
+        "glsl",
+        "procedural-generation",
+        "procedural-materials"
+      ],
+      "cover": "/covers/viral-gokayfem-glsl-studies.webp",
+      "sfx": "BOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~167★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-11-29T14:51:24.622Z",
+      "htmlUrl": "https://github.com/gokayfem/glsl-studies"
     },
     {
       "id": "viral-1477326046",
@@ -1054,219 +1232,12 @@
       "htmlUrl": "https://github.com/gatehouse10/elite-dangerous-overlay-x64"
     },
     {
-      "id": "viral-1477423776",
-      "name": "minecraft-overlay-x64",
-      "owner": "owl663",
-      "description": "Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay",
-      "language": "C++",
-      "stars": 541,
-      "updatedAt": 1796066616000,
-      "topics": [
-        "aimbot",
-        "cheat",
-        "cheats",
-        "esp",
-        "ghost-client"
-      ],
-      "cover": "/covers/viral-owl663-minecraft-overlay-x64.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~203★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T17:58:39.124Z",
-      "htmlUrl": "https://github.com/owl663/minecraft-overlay-x64"
-    },
-    {
-      "id": "viral-1477145361",
-      "name": "liveportrait-webui",
-      "owner": "Graysons504",
-      "description": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-      "language": "Python",
-      "stars": 663,
-      "updatedAt": 1795996172000,
-      "topics": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "liveportrait"
-      ],
-      "cover": "/covers/viral-graysons504-liveportrait-webui.webp",
-      "sfx": "HOT!!",
-      "height": "medium",
-      "godMode": "Going viral (~200★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/Graysons504/liveportrait-webui"
-    },
-    {
-      "id": "viral-1477524131",
-      "name": "code-blocks-session-manager-x64",
-      "owner": "BjornLester82",
-      "description": "Code::Blocks Code Blocks Session Manager, Code Blocks Session Manager, Code::Blocks, Code Blocks Session Manager",
-      "language": "Python",
-      "stars": 521,
-      "updatedAt": 1796024490000,
-      "topics": [
-        "ai-ide",
-        "code",
-        "code-blocks",
-        "code-blocks-2026",
-        "code-blocks-portable"
-      ],
-      "cover": "/covers/viral-bjornlester82-code-blocks-session-manager-x64.webp",
-      "sfx": "VIRAL!!",
-      "height": "tall",
-      "godMode": "Going viral (~1042★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T17:58:39.124Z",
-      "htmlUrl": "https://github.com/BjornLester82/code-blocks-session-manager-x64"
-    },
-    {
-      "id": "viral-1477307140",
-      "name": "gpt-fdisk-setup",
-      "owner": "enameldrift",
-      "description": "Gpt Fdisk, Gpt Fdisk Windows, Gpt Fdisk, GPT fdisk",
-      "language": "Python",
-      "stars": 456,
-      "updatedAt": 1796008656000,
-      "topics": [
-        "gpt",
-        "gpt-fdisk",
-        "gpt-fdisk-2026",
-        "gpt-fdisk-download",
-        "gpt-fdisk-portable"
-      ],
-      "cover": "/covers/viral-enameldrift-gpt-fdisk-setup.webp",
-      "sfx": "RISE!!",
-      "height": "medium",
-      "godMode": "Going viral (~150★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/enameldrift/gpt-fdisk-setup"
-    },
-    {
-      "id": "viral-1477188901",
-      "name": "depth-incremental-script",
-      "owner": "lichencove",
-      "description": "Depth Incremental Script, Depth Incremental Script Windows, Depth Incremental Script, Depth Incremental",
-      "language": "Lua",
-      "stars": 454,
-      "updatedAt": 1795998217000,
-      "topics": [
-        "depth",
-        "depth-incremental",
-        "depth-incremental-autofarm",
-        "depth-incremental-roblox",
-        "depth-incremental-roblox-script"
-      ],
-      "cover": "/covers/viral-lichencove-depth-incremental-script.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~908★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/lichencove/depth-incremental-script"
-    },
-    {
-      "id": "viral-1477208560",
-      "name": "runaways-script-hub",
-      "owner": "quillgauge65",
-      "description": "RUNAWAYS — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v1.0.8).",
-      "language": "Lua",
-      "stars": 409,
-      "updatedAt": 1796000123000,
-      "topics": [
-        "roblox-script",
-        "roblox-scripts",
-        "runaways",
-        "runaways-autofarm",
-        "runaways-roblox"
-      ],
-      "cover": "/covers/viral-quillgauge65-runaways-script-hub.webp",
-      "sfx": "VIRAL!!",
-      "height": "tall",
-      "godMode": "Going viral (~818★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/quillgauge65/runaways-script-hub"
-    },
-    {
-      "id": "viral-1477256916",
-      "name": "gpt-sovits-local-ai-x64",
-      "owner": "drawbridgeoasis19",
-      "description": "GPT-SoVITS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.5.6).",
-      "language": "Python",
-      "stars": 395,
-      "updatedAt": 1796004511000,
-      "topics": [
-        "comfyui",
-        "gpt",
-        "gpt-sovits",
-        "gpt-sovits-2026",
-        "gpt-sovits-installer"
-      ],
-      "cover": "/covers/viral-drawbridgeoasis19-gpt-sovits-local-ai-x64.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~790★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64"
-    },
-    {
-      "id": "viral-1477324977",
-      "name": "fish-speech-local-ai",
-      "owner": "umbercellar",
-      "description": "Fish Speech — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.9).",
-      "language": "Python",
-      "stars": 388,
-      "updatedAt": 1796010104000,
-      "topics": [
-        "comfyui",
-        "fish",
-        "fish-speech",
-        "fish-speech-2026",
-        "fish-speech-installer"
-      ],
-      "cover": "/covers/viral-umbercellar-fish-speech-local-ai.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~776★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T05:32:37.838Z",
-      "htmlUrl": "https://github.com/umbercellar/fish-speech-local-ai"
-    },
-    {
-      "id": "viral-1477526990",
-      "name": "ldsr-portable-x64",
-      "owner": "samlheath",
-      "description": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
-      "language": "Python",
-      "stars": 330,
-      "updatedAt": 1796024665000,
-      "topics": [
-        "comfyui",
-        "ldsr",
-        "ldsr-2026",
-        "ldsr-installer",
-        "ldsr-portable"
-      ],
-      "cover": "/covers/viral-samlheath-ldsr-portable-x64.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~278★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-30T17:58:39.124Z",
-      "htmlUrl": "https://github.com/samlheath/ldsr-portable-x64"
-    },
-    {
       "id": "viral-1467736489",
       "name": "clipy",
       "owner": "clipy-recorder",
       "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
       "language": "Rust",
-      "stars": 1926,
+      "stars": 1956,
       "updatedAt": 1796277521000,
       "topics": [
         "agent-readable",
@@ -1282,29 +1253,6 @@
       "viral": true,
       "spottedAt": "2026-11-29T14:51:24.622Z",
       "htmlUrl": "https://github.com/clipy-recorder/clipy"
-    },
-    {
-      "id": "viral-1463683138",
-      "name": "agy-fast",
-      "owner": "INK-Q",
-      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "language": "TypeScript",
-      "stars": 3225,
-      "updatedAt": 1796119533000,
-      "topics": [
-        "ai-agent",
-        "ai-coding",
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-ide"
-      ],
-      "cover": "/covers/viral-ink-q-agy-fast.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~244★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-11-29T14:51:24.622Z",
-      "htmlUrl": "https://github.com/INK-Q/agy-fast"
     },
     {
       "id": "viral-1460452633",
@@ -1330,27 +1278,73 @@
       "htmlUrl": "https://github.com/pierridotite/mobile-agent-testers"
     },
     {
-      "id": "viral-1474216799",
-      "name": "glsl-studies",
-      "owner": "gokayfem",
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "language": "GLSL",
-      "stars": 1168,
-      "updatedAt": 1796044434000,
+      "id": "viral-1477145361",
+      "name": "liveportrait-webui",
+      "owner": "Graysons504",
+      "description": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "language": "Python",
+      "stars": 663,
+      "updatedAt": 1795996172000,
       "topics": [
-        "computer-graphics",
-        "fragment-shader",
-        "glsl",
-        "procedural-generation",
-        "procedural-materials"
+        "comfyui",
+        "cuda",
+        "download",
+        "fp8",
+        "liveportrait"
       ],
-      "cover": "/covers/viral-gokayfem-glsl-studies.webp",
-      "sfx": "BOOM!!",
+      "cover": "/covers/viral-graysons504-liveportrait-webui.webp",
+      "sfx": "HOT!!",
       "height": "medium",
-      "godMode": "Going viral (~167★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~200★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-11-29T14:51:24.622Z",
-      "htmlUrl": "https://github.com/gokayfem/glsl-studies"
+      "spottedAt": "2026-11-30T05:32:37.838Z",
+      "htmlUrl": "https://github.com/Graysons504/liveportrait-webui"
+    },
+    {
+      "id": "viral-1477423776",
+      "name": "minecraft-overlay-x64",
+      "owner": "owl663",
+      "description": "Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay",
+      "language": "C++",
+      "stars": 541,
+      "updatedAt": 1796066616000,
+      "topics": [
+        "aimbot",
+        "cheat",
+        "cheats",
+        "esp",
+        "ghost-client"
+      ],
+      "cover": "/covers/viral-owl663-minecraft-overlay-x64.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~203★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-11-30T17:58:39.124Z",
+      "htmlUrl": "https://github.com/owl663/minecraft-overlay-x64"
+    },
+    {
+      "id": "viral-1477524131",
+      "name": "code-blocks-session-manager-x64",
+      "owner": "BjornLester82",
+      "description": "Code::Blocks Code Blocks Session Manager, Code Blocks Session Manager, Code::Blocks, Code Blocks Session Manager",
+      "language": "Python",
+      "stars": 521,
+      "updatedAt": 1796024490000,
+      "topics": [
+        "ai-ide",
+        "code",
+        "code-blocks",
+        "code-blocks-2026",
+        "code-blocks-portable"
+      ],
+      "cover": "/covers/viral-bjornlester82-code-blocks-session-manager-x64.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~1042★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-11-30T17:58:39.124Z",
+      "htmlUrl": "https://github.com/BjornLester82/code-blocks-session-manager-x64"
     }
   ]
 }

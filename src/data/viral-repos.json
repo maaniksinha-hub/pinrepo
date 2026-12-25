@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:05:11.280Z",
+  "updatedAt": "2026-12-25T12:54:39.643Z",
   "source": "github-search-velocity",
   "repos": [
     {
@@ -8,16 +8,16 @@
       "owner": "the-shop",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "Unknown",
-      "stars": 24238,
+      "stars": 24528,
       "updatedAt": 1798122925000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-the-shop-mitnc.webp",
-      "sfx": "BOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~4319★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~4102★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-25T04:05:11.280Z",
       "htmlUrl": "https://github.com/the-shop/mitnc"
@@ -28,7 +28,7 @@
       "owner": "Bndrwe",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
       "language": "Python",
-      "stars": 3885,
+      "stars": 3994,
       "updatedAt": 1798131180000,
       "topics": [
         "3d",
@@ -40,10 +40,30 @@
       "cover": "/covers/viral-bndrwe-bob.webp",
       "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~617★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~599★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T22:24:31.537Z",
       "htmlUrl": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "id": "viral-1510069953",
+      "name": "alma",
+      "owner": "yetone",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "stars": 3623,
+      "updatedAt": 1798202442000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-yetone-alma.webp",
+      "sfx": "FIRE!",
+      "height": "tall",
+      "godMode": "Going viral (~3512★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T22:24:31.537Z",
+      "htmlUrl": "https://github.com/yetone/alma"
     },
     {
       "id": "viral-1509831685",
@@ -51,7 +71,7 @@
       "owner": "cvhris144",
       "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "language": "Unknown",
-      "stars": 2120,
+      "stars": 2361,
       "updatedAt": 1798101698000,
       "topics": [
         "ai-chatbot",
@@ -63,30 +83,10 @@
       "cover": "/covers/viral-cvhris144-uncensored-ai-photo-video-generators.webp",
       "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~2588★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~1990★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
-    },
-    {
-      "id": "viral-1510069953",
-      "name": "alma",
-      "owner": "yetone",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "language": "Go",
-      "stars": 2040,
-      "updatedAt": 1798165607000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-yetone-alma.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~3073★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T22:24:31.537Z",
-      "htmlUrl": "https://github.com/yetone/alma"
     },
     {
       "id": "viral-1498891528",
@@ -94,8 +94,8 @@
       "owner": "yushu-ing",
       "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private R",
       "language": "Swift",
-      "stars": 1746,
-      "updatedAt": 1798161134000,
+      "stars": 1821,
+      "updatedAt": 1798199458000,
       "topics": [
         "appkit",
         "apple-intelligence",
@@ -117,7 +117,7 @@
       "owner": "web-casa",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "language": "Go",
-      "stars": 1442,
+      "stars": 1461,
       "updatedAt": 1798133140000,
       "topics": [
         "ai-agent",
@@ -135,35 +135,12 @@
       "htmlUrl": "https://github.com/web-casa/divemakeup"
     },
     {
-      "id": "viral-1506266957",
-      "name": "codex-jailbreak",
-      "owner": "vunokfertoas",
-      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-      "language": "Python",
-      "stars": 1558,
-      "updatedAt": 1798066649000,
-      "topics": [
-        "ai-jailbreak",
-        "codex",
-        "codex-cli",
-        "codex-jailbreak",
-        "jailbreak"
-      ],
-      "cover": "/covers/viral-vunokfertoas-codex-jailbreak.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~481★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T13:01:47.587Z",
-      "htmlUrl": "https://github.com/vunokfertoas/codex-jailbreak"
-    },
-    {
       "id": "viral-1509446859",
       "name": "paywall-expert",
       "owner": "adaptyteam",
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "language": "Python",
-      "stars": 1119,
+      "stars": 1170,
       "updatedAt": 1798144506000,
       "topics": [
         "claude-code",
@@ -175,7 +152,7 @@
       "cover": "/covers/viral-adaptyteam-paywall-expert.webp",
       "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~1002★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~788★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T22:24:31.537Z",
       "htmlUrl": "https://github.com/adaptyteam/paywall-expert"
@@ -204,6 +181,72 @@
       "htmlUrl": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
     },
     {
+      "id": "viral-1506266957",
+      "name": "codex-jailbreak",
+      "owner": "vunokfertoas",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "language": "Python",
+      "stars": 1570,
+      "updatedAt": 1798066649000,
+      "topics": [
+        "ai-jailbreak",
+        "codex",
+        "codex-cli",
+        "codex-jailbreak",
+        "jailbreak"
+      ],
+      "cover": "/covers/viral-vunokfertoas-codex-jailbreak.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~435★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T13:01:47.587Z",
+      "htmlUrl": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "id": "viral-1502197773",
+      "name": "ZDTaichu5.1-4B",
+      "owner": "Taichu-AI",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "language": "Python",
+      "stars": 2532,
+      "updatedAt": 1797780834000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-taichu-ai-zdtaichu5-1-4b.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~367★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T13:01:47.587Z",
+      "htmlUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    },
+    {
+      "id": "viral-1508202696",
+      "name": "ASPNET-CVE-2026-142748-Hardening",
+      "owner": "owencherry",
+      "description": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
+      "language": "Unknown",
+      "stars": 471,
+      "updatedAt": 1798140387000,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis-hardening",
+        "incident-response"
+      ],
+      "cover": "/covers/viral-owencherry-aspnet-cve-2026-142748-hardening.webp",
+      "sfx": "ZOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~265★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-23T22:28:37.487Z",
+      "htmlUrl": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening"
+    },
+    {
       "id": "viral-1506266301",
       "name": "dsh-purge",
       "owner": "binkljinokef",
@@ -227,24 +270,27 @@
       "htmlUrl": "https://github.com/binkljinokef/dsh-purge"
     },
     {
-      "id": "viral-1502197773",
-      "name": "ZDTaichu5.1-4B",
-      "owner": "Taichu-AI",
-      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "id": "viral-1509690247",
+      "name": "gary-hometown-3d",
+      "owner": "garycaogan",
+      "description": "江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面",
       "language": "Python",
-      "stars": 2523,
-      "updatedAt": 1797780834000,
+      "stars": 312,
+      "updatedAt": 1798188643000,
       "topics": [
-        "trending",
-        "github"
+        "blender",
+        "claude",
+        "cloud-rendering",
+        "cycles",
+        "procedural"
       ],
-      "cover": "/covers/viral-taichu-ai-zdtaichu5-1-4b.webp",
-      "sfx": "RISE!!",
+      "cover": "/covers/viral-garycaogan-gary-hometown-3d.webp",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~386★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~243★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-24T13:01:47.587Z",
-      "htmlUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+      "spottedAt": "2026-12-25T04:05:11.280Z",
+      "htmlUrl": "https://github.com/garycaogan/gary-hometown-3d"
     },
     {
       "id": "viral-1507858237",
@@ -252,7 +298,7 @@
       "owner": "erfanzar",
       "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "language": "Rust",
-      "stars": 704,
+      "stars": 764,
       "updatedAt": 1798054501000,
       "topics": [
         "anthropic-api",
@@ -262,9 +308,9 @@
         "metal"
       ],
       "cover": "/covers/viral-erfanzar-inferrax.webp",
-      "sfx": "VIRAL!!",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~320★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~298★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-23T22:28:37.487Z",
       "htmlUrl": "https://github.com/erfanzar/inferrax"
@@ -275,7 +321,7 @@
       "owner": "zeeekh35k",
       "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "language": "Python",
-      "stars": 550,
+      "stars": 557,
       "updatedAt": 1798068281000,
       "topics": [
         "ai",
@@ -285,35 +331,32 @@
         "llm"
       ],
       "cover": "/covers/viral-zeeekh35k-deepseek-pojia.webp",
-      "sfx": "VIRAL!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~443★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~346★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/zeeekh35k/deepseek-pojia"
     },
     {
-      "id": "viral-1508202696",
-      "name": "ASPNET-CVE-2026-142748-Hardening",
-      "owner": "owencherry",
-      "description": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
-      "language": "Unknown",
-      "stars": 453,
-      "updatedAt": 1798140387000,
+      "id": "viral-1503106147",
+      "name": "3uFPSync",
+      "owner": "khanhduytran0",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stars": 2172,
+      "updatedAt": 1797676245000,
       "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis-hardening",
-        "incident-response"
+        "trending",
+        "github"
       ],
-      "cover": "/covers/viral-owencherry-aspnet-cve-2026-142748-hardening.webp",
-      "sfx": "ZOOM!!",
+      "cover": "/covers/viral-khanhduytran0-3ufpsync.webp",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~265★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~355★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-23T22:28:37.487Z",
-      "htmlUrl": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening"
+      "spottedAt": "2026-12-24T13:01:47.587Z",
+      "htmlUrl": "https://github.com/khanhduytran0/3uFPSync"
     },
     {
       "id": "viral-1506359328",
@@ -321,7 +364,7 @@
       "owner": "khang99kl",
       "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "language": "Python",
-      "stars": 1173,
+      "stars": 1175,
       "updatedAt": 1797910974000,
       "topics": [
         "ai-pentest",
@@ -333,30 +376,10 @@
       "cover": "/covers/viral-khang99kl-ai-pentest.webp",
       "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~371★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~333★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/khang99kl/ai-pentest"
-    },
-    {
-      "id": "viral-1503106147",
-      "name": "3uFPSync",
-      "owner": "khanhduytran0",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python",
-      "stars": 2164,
-      "updatedAt": 1797676245000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-khanhduytran0-3ufpsync.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~376★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T13:01:47.587Z",
-      "htmlUrl": "https://github.com/khanhduytran0/3uFPSync"
     },
     {
       "id": "viral-1509446859",
@@ -382,54 +405,12 @@
       "htmlUrl": "https://github.com/ABurakk/paywall-expert"
     },
     {
-      "id": "viral-1503565304",
-      "name": "opentick",
-      "owner": "RitOnchain",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "language": "HTML",
-      "stars": 1541,
-      "updatedAt": 1797762441000,
-      "topics": [
-        "anthropic",
-        "rattle",
-        "self-hosted",
-        "tradingview-alternative"
-      ],
-      "cover": "/covers/viral-ritonchain-opentick.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~285★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T22:24:31.537Z",
-      "htmlUrl": "https://github.com/RitOnchain/opentick"
-    },
-    {
-      "id": "viral-1510312403",
-      "name": "project-genesis",
-      "owner": "startvoyager",
-      "description": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
-      "language": "JavaScript",
-      "stars": 284,
-      "updatedAt": 1798154094000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-startvoyager-project-genesis.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~548★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T22:24:31.537Z",
-      "htmlUrl": "https://github.com/startvoyager/project-genesis"
-    },
-    {
       "id": "viral-1509377188",
       "name": "native-kit",
       "owner": "danielwh2",
       "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
       "language": "Rust",
-      "stars": 281,
+      "stars": 325,
       "updatedAt": 1798165649000,
       "topics": [
         "ai-agents",
@@ -445,6 +426,180 @@
       "viral": true,
       "spottedAt": "2026-12-25T04:05:11.280Z",
       "htmlUrl": "https://github.com/danielwh2/native-kit"
+    },
+    {
+      "id": "viral-1510687439",
+      "name": "magic-scraper",
+      "owner": "Abomination81",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "language": "Python",
+      "stars": 308,
+      "updatedAt": 1798151181000,
+      "topics": [
+        "cli",
+        "csv",
+        "data-extraction",
+        "json",
+        "mcp-server"
+      ],
+      "cover": "/covers/viral-abomination81-magic-scraper.webp",
+      "sfx": "FIRE!",
+      "height": "tall",
+      "godMode": "Going viral (~509★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-25T12:54:39.643Z",
+      "htmlUrl": "https://github.com/Abomination81/magic-scraper"
+    },
+    {
+      "id": "viral-1508375396",
+      "name": "awesome-geo-benchmarks",
+      "owner": "Albert-Weasker",
+      "description": "Open AI visibility benchmark dataset: 55 SaaS & AI brands, 1,540 ChatGPT/Perplexity answers, 10,867 cited URLs (JSON/CSV) + GEO platform matrix",
+      "language": "Unknown",
+      "stars": 309,
+      "updatedAt": 1798184386000,
+      "topics": [
+        "ai-search",
+        "ai-visibility",
+        "benchmarks",
+        "dataset",
+        "generative-engine-optimization"
+      ],
+      "cover": "/covers/viral-albert-weasker-awesome-geo-benchmarks.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~267★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-23T22:28:37.487Z",
+      "htmlUrl": "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
+    },
+    {
+      "id": "viral-1503565304",
+      "name": "opentick",
+      "owner": "RitOnchain",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "stars": 1566,
+      "updatedAt": 1797762441000,
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "cover": "/covers/viral-ritonchain-opentick.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~271★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T22:24:31.537Z",
+      "htmlUrl": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "id": "viral-1510312403",
+      "name": "project-genesis",
+      "owner": "startvoyager",
+      "description": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
+      "language": "JavaScript",
+      "stars": 284,
+      "updatedAt": 1798181819000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-startvoyager-project-genesis.webp",
+      "sfx": "ZOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~321★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T22:24:31.537Z",
+      "htmlUrl": "https://github.com/startvoyager/project-genesis"
+    },
+    {
+      "id": "viral-1510867633",
+      "name": "cat-cursor",
+      "owner": "brocketdesign",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
+      "stars": 175,
+      "updatedAt": 1798184547000,
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ],
+      "cover": "/covers/viral-brocketdesign-cat-cursor.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~350★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-25T12:54:39.643Z",
+      "htmlUrl": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "id": "viral-1507809973",
+      "name": "slopsans",
+      "owner": "context-dot-dev",
+      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "language": "Python",
+      "stars": 610,
+      "updatedAt": 1798123779000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-context-dot-dev-slopsans.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~234★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-23T12:57:15.045Z",
+      "htmlUrl": "https://github.com/context-dot-dev/slopsans"
+    },
+    {
+      "id": "viral-1498066893",
+      "name": "Uncensored-AI-Image-Video-Generator",
+      "owner": "kesnsandi",
+      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "language": "Unknown",
+      "stars": 2373,
+      "updatedAt": 1797353045000,
+      "topics": [
+        "ai-animation-generator",
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa"
+      ],
+      "cover": "/covers/viral-kesnsandi-uncensored-ai-image-video-generator.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~241★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T04:26:11.844Z",
+      "htmlUrl": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"
+    },
+    {
+      "id": "viral-1501017030",
+      "name": "101-percent-of-astra-6.3",
+      "owner": "51bodila",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "language": "PowerShell",
+      "stars": 1579,
+      "updatedAt": 1797616535000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-51bodila-101-percent-of-astra-6-3.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~231★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T04:26:11.844Z",
+      "htmlUrl": "https://github.com/51bodila/101-percent-of-astra-6.3"
     },
     {
       "id": "viral-1509070644",
@@ -470,95 +625,6 @@
       "htmlUrl": "https://github.com/Networkraclippers/AI-Image-Video-Generator"
     },
     {
-      "id": "viral-1508375396",
-      "name": "awesome-geo-benchmarks",
-      "owner": "Albert-Weasker",
-      "description": "Open GEO & AI Search Visibility benchmarks (45 SaaS/AI brands, 8,835 cited URLs across ChatGPT & Perplexity, JSON/CSV dataset)",
-      "language": "Unknown",
-      "stars": 293,
-      "updatedAt": 1798075839000,
-      "topics": [
-        "ai-search",
-        "ai-visibility",
-        "benchmarks",
-        "dataset",
-        "generative-engine-optimization"
-      ],
-      "cover": "/covers/viral-albert-weasker-awesome-geo-benchmarks.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~267★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-23T22:28:37.487Z",
-      "htmlUrl": "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
-    },
-    {
-      "id": "viral-1498066893",
-      "name": "Uncensored-AI-Image-Video-Generator",
-      "owner": "kesnsandi",
-      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-      "language": "Unknown",
-      "stars": 2373,
-      "updatedAt": 1797353045000,
-      "topics": [
-        "ai-animation-generator",
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa"
-      ],
-      "cover": "/covers/viral-kesnsandi-uncensored-ai-image-video-generator.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~250★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T04:26:11.844Z",
-      "htmlUrl": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"
-    },
-    {
-      "id": "viral-1501017030",
-      "name": "101-percent-of-astra-6.3",
-      "owner": "51bodila",
-      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "language": "PowerShell",
-      "stars": 1576,
-      "updatedAt": 1797616535000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-51bodila-101-percent-of-astra-6-3.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~231★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T04:26:11.844Z",
-      "htmlUrl": "https://github.com/51bodila/101-percent-of-astra-6.3"
-    },
-    {
-      "id": "viral-1509690247",
-      "name": "gary-hometown-3d",
-      "owner": "garycaogan",
-      "description": "江南老家：一条 46 秒一镜到底的老屋小院，看着像手机随手拍，其实全是 Blender 渲的。场景代码、镜头、手机画质后期、声音和云渲染操作指引都在里面",
-      "language": "Python",
-      "stars": 226,
-      "updatedAt": 1798092494000,
-      "topics": [
-        "blender",
-        "claude",
-        "cloud-rendering",
-        "cycles",
-        "procedural"
-      ],
-      "cover": "/covers/viral-garycaogan-gary-hometown-3d.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~247★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-25T04:05:11.280Z",
-      "htmlUrl": "https://github.com/garycaogan/gary-hometown-3d"
-    },
-    {
       "id": "viral-1509303879",
       "name": "deepseek-harness-pojia",
       "owner": "bharinosha",
@@ -580,29 +646,6 @@
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/bharinosha/deepseek-harness-pojia"
-    },
-    {
-      "id": "viral-1509304500",
-      "name": "gpt-pojia",
-      "owner": "hawerjamon",
-      "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "language": "Python",
-      "stars": 186,
-      "updatedAt": 1798068300000,
-      "topics": [
-        "ai",
-        "gpt",
-        "jailbreak",
-        "llm",
-        "prompt"
-      ],
-      "cover": "/covers/viral-hawerjamon-gpt-pojia.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~302★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T13:01:47.587Z",
-      "htmlUrl": "https://github.com/hawerjamon/gpt-pojia"
     },
     {
       "id": "viral-1509730761",
@@ -628,13 +671,36 @@
       "htmlUrl": "https://github.com/vestigonhq/vestigonhq"
     },
     {
+      "id": "viral-1509304500",
+      "name": "gpt-pojia",
+      "owner": "hawerjamon",
+      "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "language": "Python",
+      "stars": 186,
+      "updatedAt": 1798068300000,
+      "topics": [
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt"
+      ],
+      "cover": "/covers/viral-hawerjamon-gpt-pojia.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~302★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-24T13:01:47.587Z",
+      "htmlUrl": "https://github.com/hawerjamon/gpt-pojia"
+    },
+    {
       "id": "viral-1503764845",
       "name": "skyfall",
       "owner": "PycKamil",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stars": 2701,
-      "updatedAt": 1798158265000,
+      "stars": 2833,
+      "updatedAt": 1798192124000,
       "topics": [
         "trending",
         "github"
@@ -642,30 +708,79 @@
       "cover": "/covers/viral-pyckamil-skyfall.webp",
       "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~517★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~507★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-23T12:57:15.045Z",
       "htmlUrl": "https://github.com/PycKamil/skyfall"
     },
     {
-      "id": "viral-1507809973",
-      "name": "slopsans",
-      "owner": "context-dot-dev",
-      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "language": "Python",
-      "stars": 593,
-      "updatedAt": 1798123779000,
+      "id": "viral-1508447971",
+      "name": "grove",
+      "owner": "charles-grove",
+      "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+      "language": "TypeScript",
+      "stars": 112,
+      "updatedAt": 1798026058000,
       "topics": [
-        "trending",
-        "github"
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "mcp",
+        "nextjs"
       ],
-      "cover": "/covers/viral-context-dot-dev-slopsans.webp",
-      "sfx": "HOT!!",
+      "cover": "/covers/viral-charles-grove-grove.webp",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~265★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~209★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-23T12:57:15.045Z",
-      "htmlUrl": "https://github.com/context-dot-dev/slopsans"
+      "spottedAt": "2026-12-23T22:28:37.487Z",
+      "htmlUrl": "https://github.com/charles-grove/grove"
+    },
+    {
+      "id": "viral-1497050842",
+      "name": "freefall",
+      "owner": "walidboulanouar",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stars": 43294,
+      "updatedAt": 1798197413000,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini"
+      ],
+      "cover": "/covers/viral-walidboulanouar-freefall.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~4109★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-21T23:57:40.057Z",
+      "htmlUrl": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "id": "viral-1496974666",
+      "name": "opensky",
+      "owner": "saadkamal",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 8323,
+      "updatedAt": 1798203225000,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "cover": "/covers/viral-saadkamal-opensky.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~785★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-21T23:57:40.057Z",
+      "htmlUrl": "https://github.com/saadkamal/opensky"
     },
     {
       "id": "viral-1498030094",
@@ -673,7 +788,7 @@
       "owner": "azakhary",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 7615,
+      "stars": 7717,
       "updatedAt": 1798118471000,
       "topics": [
         "trending",
@@ -682,7 +797,7 @@
       "cover": "/covers/viral-azakhary-humanoit.webp",
       "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~802★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~782★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-22T05:32:52.232Z",
       "htmlUrl": "https://github.com/azakhary/humanoit"
@@ -693,8 +808,8 @@
       "owner": "lymvista",
       "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
       "language": "Rust",
-      "stars": 6162,
-      "updatedAt": 1798170762000,
+      "stars": 6265,
+      "updatedAt": 1798202812000,
       "topics": [
         "claude-code",
         "codex",
@@ -705,7 +820,7 @@
       "cover": "/covers/viral-lymvista-deskdive.webp",
       "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~631★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~618★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-22T05:32:52.232Z",
       "htmlUrl": "https://github.com/lymvista/DeskDive"
@@ -716,8 +831,8 @@
       "owner": "nexu-io",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost mo",
       "language": "TypeScript",
-      "stars": 2478,
-      "updatedAt": 1798142436000,
+      "stars": 2514,
+      "updatedAt": 1798196228000,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -726,12 +841,35 @@
         "codex"
       ],
       "cover": "/covers/viral-nexu-io-opentv.webp",
-      "sfx": "BOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~246★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~232★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-22T13:17:02.456Z",
       "htmlUrl": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "id": "viral-1499238862",
+      "name": "blender-anything",
+      "owner": "TiElixir",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "language": "Python",
+      "stars": 2310,
+      "updatedAt": 1798099272000,
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code"
+      ],
+      "cover": "/covers/viral-tielixir-blender-anything.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~257★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-22T05:32:52.232Z",
+      "htmlUrl": "https://github.com/TiElixir/blender-anything"
     },
     {
       "id": "viral-1490952445",
@@ -757,29 +895,6 @@
       "htmlUrl": "https://github.com/future-agi/omega"
     },
     {
-      "id": "viral-1499238862",
-      "name": "blender-anything",
-      "owner": "TiElixir",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "language": "Python",
-      "stars": 2211,
-      "updatedAt": 1798099272000,
-      "topics": [
-        "3d-reconstruction",
-        "agent-skills",
-        "blender",
-        "camera-tracking",
-        "claude-code"
-      ],
-      "cover": "/covers/viral-tielixir-blender-anything.webp",
-      "sfx": "ZOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~256★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-22T05:32:52.232Z",
-      "htmlUrl": "https://github.com/TiElixir/blender-anything"
-    },
-    {
       "id": "viral-1501091344",
       "name": "Anime-AI-Image-Video-Generator",
       "owner": "julianpatrick73",
@@ -797,7 +912,7 @@
       "cover": "/covers/viral-julianpatrick73-anime-ai-image-video-generator.webp",
       "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~261★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~249★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-23T04:18:48.153Z",
       "htmlUrl": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
@@ -872,125 +987,13 @@
       "htmlUrl": "https://github.com/RealmObelisk/AQUA-Studio"
     },
     {
-      "id": "viral-1501052455",
-      "name": "AI-Waifu-Generator",
-      "owner": "arkanapatrick",
-      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "language": "Python",
-      "stars": 1298,
-      "updatedAt": 1797531309000,
-      "topics": [
-        "adult-api",
-        "ai-animation-generator",
-        "ai-companion",
-        "ai-image-generator-free",
-        "anime-api"
-      ],
-      "cover": "/covers/viral-arkanapatrick-ai-waifu-generator.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~225★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-22T13:17:02.456Z",
-      "htmlUrl": "https://github.com/arkanapatrick/AI-Waifu-Generator"
-    },
-    {
-      "id": "viral-1507305613",
-      "name": "squirrel-view-opus-5-6",
-      "owner": "Zambrini",
-      "description": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
-      "language": "Python",
-      "stars": 316,
-      "updatedAt": 1797994306000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-zambrini-squirrel-view-opus-5-6.webp",
-      "sfx": "VIRAL!!",
-      "height": "medium",
-      "godMode": "Going viral (~183★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-23T04:18:48.153Z",
-      "htmlUrl": "https://github.com/Zambrini/squirrel-view-opus-5-6"
-    },
-    {
-      "id": "viral-1508447971",
-      "name": "grove",
-      "owner": "charles-grove",
-      "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-      "language": "TypeScript",
-      "stars": 111,
-      "updatedAt": 1798026058000,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-assistant",
-        "mcp",
-        "nextjs"
-      ],
-      "cover": "/covers/viral-charles-grove-grove.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~209★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-23T22:28:37.487Z",
-      "htmlUrl": "https://github.com/charles-grove/grove"
-    },
-    {
-      "id": "viral-1497050842",
-      "name": "freefall",
-      "owner": "walidboulanouar",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "stars": 42862,
-      "updatedAt": 1798167794000,
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini"
-      ],
-      "cover": "/covers/viral-walidboulanouar-freefall.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~4215★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-21T23:57:40.057Z",
-      "htmlUrl": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "id": "viral-1496974666",
-      "name": "opensky",
-      "owner": "saadkamal",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "language": "JavaScript",
-      "stars": 8218,
-      "updatedAt": 1798147038000,
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "codex",
-        "computer-use",
-        "desktop-agent"
-      ],
-      "cover": "/covers/viral-saadkamal-opensky.webp",
-      "sfx": "VIRAL!!",
-      "height": "tall",
-      "godMode": "Going viral (~803★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-21T23:57:40.057Z",
-      "htmlUrl": "https://github.com/saadkamal/opensky"
-    },
-    {
       "id": "viral-1504593201",
       "name": "skyphone",
       "owner": "qybaihe",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "language": "Rust",
-      "stars": 1100,
-      "updatedAt": 1798105184000,
+      "stars": 1135,
+      "updatedAt": 1798197193000,
       "topics": [
         "adb",
         "ai-agent",
@@ -999,9 +1002,9 @@
         "cli"
       ],
       "cover": "/covers/viral-qybaihe-skyphone.webp",
-      "sfx": "BOOM!!",
+      "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~246★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~234★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-21T23:57:40.057Z",
       "htmlUrl": "https://github.com/qybaihe/skyphone"
@@ -1012,8 +1015,8 @@
       "owner": "soci-art",
       "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
       "language": "Swift",
-      "stars": 995,
-      "updatedAt": 1798134229000,
+      "stars": 996,
+      "updatedAt": 1798195501000,
       "topics": [
         "trending",
         "github"
@@ -1032,7 +1035,7 @@
       "owner": "cicinauramaya",
       "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
       "language": "Unknown",
-      "stars": 584,
+      "stars": 593,
       "updatedAt": 1798139086000,
       "topics": [
         "aspnet",
@@ -1048,26 +1051,6 @@
       "viral": true,
       "spottedAt": "2026-12-21T23:57:40.057Z",
       "htmlUrl": "https://github.com/cicinauramaya/NemesIIS-Mitigation"
-    },
-    {
-      "id": "viral-1499319429",
-      "name": "siri-llm",
-      "owner": "SirilLM",
-      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "language": "JavaScript",
-      "stars": 2763,
-      "updatedAt": 1797736132000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-sirillm-siri-llm.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~322★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-21T23:57:40.057Z",
-      "htmlUrl": "https://github.com/SirilLM/siri-llm"
     },
     {
       "id": "viral-1488329923",
@@ -1107,7 +1090,7 @@
       "cover": "/covers/viral-jasersandi-ai-girlfriend-photo-video-generator.webp",
       "sfx": "VIRAL!!",
       "height": "tall",
-      "godMode": "Going viral (~249★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~240★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-21T23:57:40.057Z",
       "htmlUrl": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator"
@@ -1153,6 +1136,69 @@
       "htmlUrl": "https://github.com/IA-pour-adultes/ai-best-video-tool"
     },
     {
+      "id": "viral-1501052455",
+      "name": "AI-Waifu-Generator",
+      "owner": "arkanapatrick",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "language": "Python",
+      "stars": 1298,
+      "updatedAt": 1797531309000,
+      "topics": [
+        "adult-api",
+        "ai-animation-generator",
+        "ai-companion",
+        "ai-image-generator-free",
+        "anime-api"
+      ],
+      "cover": "/covers/viral-arkanapatrick-ai-waifu-generator.webp",
+      "sfx": "RISE!!",
+      "height": "tall",
+      "godMode": "Going viral (~225★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-22T13:17:02.456Z",
+      "htmlUrl": "https://github.com/arkanapatrick/AI-Waifu-Generator"
+    },
+    {
+      "id": "viral-1507305613",
+      "name": "squirrel-view-opus-5-6",
+      "owner": "Zambrini",
+      "description": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
+      "language": "Python",
+      "stars": 316,
+      "updatedAt": 1797994306000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-zambrini-squirrel-view-opus-5-6.webp",
+      "sfx": "VIRAL!!",
+      "height": "medium",
+      "godMode": "Going viral (~183★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-23T04:18:48.153Z",
+      "htmlUrl": "https://github.com/Zambrini/squirrel-view-opus-5-6"
+    },
+    {
+      "id": "viral-1499319429",
+      "name": "siri-llm",
+      "owner": "SirilLM",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "stars": 2790,
+      "updatedAt": 1797736132000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-sirillm-siri-llm.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~312★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-21T23:57:40.057Z",
+      "htmlUrl": "https://github.com/SirilLM/siri-llm"
+    },
+    {
       "id": "viral-1492178819",
       "name": "ACE-Music-V1-Flash",
       "owner": "ACE-Music",
@@ -1181,7 +1227,7 @@
       "owner": "Sudhendra",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stars": 1799,
+      "stars": 1804,
       "updatedAt": 1798153108000,
       "topics": [
         "ai-agents",
@@ -1191,9 +1237,9 @@
         "llm"
       ],
       "cover": "/covers/viral-sudhendra-pretrain-index.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~340★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~319★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-20T16:37:01.461Z",
       "htmlUrl": "https://github.com/Sudhendra/pretrain-index"
@@ -1204,7 +1250,7 @@
       "owner": "LEXUGE",
       "description": "Block known Anthropic source networks",
       "language": "Unknown",
-      "stars": 882,
+      "stars": 888,
       "updatedAt": 1797794831000,
       "topics": [
         "trending",
@@ -1283,52 +1329,6 @@
       "viral": true,
       "spottedAt": "2026-12-21T13:56:53.238Z",
       "htmlUrl": "https://github.com/falconer1340/vector-search-rag-kit"
-    },
-    {
-      "id": "viral-1505416764",
-      "name": "threejs-shaders-kit",
-      "owner": "rolandglass79",
-      "description": "Three.js WebGL Shaders, Postprocessing & 3D Scenes Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "language": "JavaScript",
-      "stars": 292,
-      "updatedAt": 1797858070000,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "cover": "/covers/viral-rolandglass79-threejs-shaders-kit.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~584★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-21T13:56:53.238Z",
-      "htmlUrl": "https://github.com/rolandglass79/threejs-shaders-kit"
-    },
-    {
-      "id": "viral-1505356591",
-      "name": "playwright-testing-kit",
-      "owner": "covehypervisor",
-      "description": "Quality engineering Agent Skills for Playwright E2E automation, Vitest unit testing, TDD workflows, systematic debugging, and code review.",
-      "language": "JavaScript",
-      "stars": 292,
-      "updatedAt": 1797858064000,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "cover": "/covers/viral-covehypervisor-playwright-testing-kit.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~584★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-21T13:56:53.238Z",
-      "htmlUrl": "https://github.com/covehypervisor/playwright-testing-kit"
     }
   ]
 }

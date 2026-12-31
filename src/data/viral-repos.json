@@ -1,23 +1,43 @@
 {
-  "updatedAt": "2026-12-31T04:37:50.790Z",
+  "updatedAt": "2026-12-31T13:44:58.409Z",
   "source": "github-search-velocity",
   "repos": [
+    {
+      "id": "viral-1510069953",
+      "name": "alma",
+      "owner": "yetone",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "stars": 8420,
+      "updatedAt": 1798724650000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-yetone-alma.webp",
+      "sfx": "FIRE!",
+      "height": "tall",
+      "godMode": "Going viral (~1192★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-31T13:44:58.409Z",
+      "htmlUrl": "https://github.com/yetone/alma"
+    },
     {
       "id": "viral-1517775349",
       "name": "Anime-Character-AI-Guide",
       "owner": "toyxyz",
       "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
       "language": "HTML",
-      "stars": 299,
+      "stars": 470,
       "updatedAt": 1798648701000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-toyxyz-anime-character-ai-guide.webp",
-      "sfx": "RISE!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~348★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~380★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-31T04:37:50.790Z",
       "htmlUrl": "https://github.com/toyxyz/Anime-Character-AI-Guide"
@@ -28,7 +48,7 @@
       "owner": "PycKamil",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stars": 3417,
+      "stars": 3431,
       "updatedAt": 1798650083000,
       "topics": [
         "ai",
@@ -38,9 +58,9 @@
         "litert-lm"
       ],
       "cover": "/covers/viral-pyckamil-skyfall.webp",
-      "sfx": "BOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~304★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~295★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-30T04:28:16.197Z",
       "htmlUrl": "https://github.com/PycKamil/skyfall"
@@ -51,7 +71,7 @@
       "owner": "DeadInternetStudios",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python",
-      "stars": 2446,
+      "stars": 3369,
       "updatedAt": 1798653377000,
       "topics": [
         "2d-graphics",
@@ -63,10 +83,33 @@
       "cover": "/covers/viral-deadinternetstudios-wet-pixels.webp",
       "sfx": "BOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~4892★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~3966★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-30T23:09:59.643Z",
       "htmlUrl": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "id": "viral-1517932807",
+      "name": "Kaban",
+      "owner": "AffPapa",
+      "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "language": "Swift",
+      "stars": 997,
+      "updatedAt": 1798698817000,
+      "topics": [
+        "appkit",
+        "apple-silicon",
+        "browser",
+        "browser-profiles",
+        "imap"
+      ],
+      "cover": "/covers/viral-affpapa-kaban.webp",
+      "sfx": "RISE!!",
+      "height": "tall",
+      "godMode": "Going viral (~877★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-31T13:44:58.409Z",
+      "htmlUrl": "https://github.com/AffPapa/Kaban"
     },
     {
       "id": "viral-1518299922",
@@ -74,8 +117,8 @@
       "owner": "xraymemory",
       "description": "LOG IN, TURN ON, FREAK OUT",
       "language": "Unknown",
-      "stars": 602,
-      "updatedAt": 1798678369000,
+      "stars": 901,
+      "updatedAt": 1798699812000,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -84,101 +127,12 @@
         "soul-md"
       ],
       "cover": "/covers/viral-xraymemory-shrooms-md.webp",
-      "sfx": "BANG!",
+      "sfx": "VIRAL!!",
       "height": "tall",
-      "godMode": "Going viral (~1123★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~984★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-30T23:09:59.643Z",
       "htmlUrl": "https://github.com/xraymemory/shrooms.md"
-    },
-    {
-      "id": "viral-1504335604",
-      "name": "piratecontextprotocol",
-      "owner": "thom-heinrich",
-      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's",
-      "language": "Python",
-      "stars": 2098,
-      "updatedAt": 1798630126000,
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm"
-      ],
-      "cover": "/covers/viral-thom-heinrich-piratecontextprotocol.webp",
-      "sfx": "VIRAL!!",
-      "height": "medium",
-      "godMode": "Going viral (~197★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T22:58:46.612Z",
-      "htmlUrl": "https://github.com/thom-heinrich/piratecontextprotocol"
-    },
-    {
-      "id": "viral-1515697284",
-      "name": "Trapman",
-      "owner": "colombo-77",
-      "description": "Endless honeypot maze for AI attack agents",
-      "language": "JavaScript",
-      "stars": 915,
-      "updatedAt": 1798671063000,
-      "topics": [
-        "ai-agents",
-        "ai-security",
-        "cyber-deception",
-        "cybersecurity",
-        "deception"
-      ],
-      "cover": "/covers/viral-colombo-77-trapman.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~395★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-30T13:30:02.586Z",
-      "htmlUrl": "https://github.com/colombo-77/Trapman"
-    },
-    {
-      "id": "viral-1516759185",
-      "name": "bleed",
-      "owner": "anomalyco",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "language": "Unknown",
-      "stars": 449,
-      "updatedAt": 1798691441000,
-      "topics": [
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp"
-      ],
-      "cover": "/covers/viral-anomalyco-bleed.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~285★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-30T23:09:59.643Z",
-      "htmlUrl": "https://github.com/anomalyco/bleed"
-    },
-    {
-      "id": "viral-1517420558",
-      "name": "game-mechanics-skill",
-      "owner": "luisMDev",
-      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
-      "language": "Unknown",
-      "stars": 446,
-      "updatedAt": 1798646122000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-luismdev-game-mechanics-skill.webp",
-      "sfx": "ZOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~392★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-30T23:09:59.643Z",
-      "htmlUrl": "https://github.com/luisMDev/game-mechanics-skill"
     },
     {
       "id": "viral-1518469845",
@@ -186,7 +140,7 @@
       "owner": "knottyapartme",
       "description": " GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server  browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repai",
       "language": "Rust",
-      "stars": 271,
+      "stars": 274,
       "updatedAt": 1798655141000,
       "topics": [
         "gta6-install",
@@ -198,30 +152,10 @@
       "cover": "/covers/viral-knottyapartme-gta6-pc-port-launcher.webp",
       "sfx": "RISE!!",
       "height": "tall",
-      "godMode": "Going viral (~542★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~335★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-31T04:37:50.790Z",
       "htmlUrl": "https://github.com/knottyapartme/gta6-pc-port-launcher"
-    },
-    {
-      "id": "viral-1517316953",
-      "name": "data-broker-opt-out-skill",
-      "owner": "ghostayame",
-      "description": "A Claude skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out. ",
-      "language": "Unknown",
-      "stars": 283,
-      "updatedAt": 1798590872000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-ghostayame-data-broker-opt-out-skill.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~230★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-30T23:09:59.643Z",
-      "htmlUrl": "https://github.com/ghostayame/data-broker-opt-out-skill"
     },
     {
       "id": "viral-1518292789",
@@ -229,19 +163,171 @@
       "owner": "gabrielbuzziv",
       "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
       "language": "TypeScript",
-      "stars": 210,
+      "stars": 262,
       "updatedAt": 1798665005000,
       "topics": [
         "trending",
         "github"
       ],
       "cover": "/covers/viral-gabrielbuzziv-social-farm.webp",
-      "sfx": "BANG!",
+      "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~389★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~285★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-31T04:37:50.790Z",
       "htmlUrl": "https://github.com/gabrielbuzziv/social-farm"
+    },
+    {
+      "id": "viral-1504335604",
+      "name": "piratecontextprotocol",
+      "owner": "thom-heinrich",
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's",
+      "language": "Python",
+      "stars": 2139,
+      "updatedAt": 1798630126000,
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm"
+      ],
+      "cover": "/covers/viral-thom-heinrich-piratecontextprotocol.webp",
+      "sfx": "RISE!!",
+      "height": "medium",
+      "godMode": "Going viral (~193★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T22:58:46.612Z",
+      "htmlUrl": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
+      "id": "viral-1511521243",
+      "name": "BUADive",
+      "owner": "AliSharjeell",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "language": "Rust",
+      "stars": 1389,
+      "updatedAt": 1798724459000,
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first"
+      ],
+      "cover": "/covers/viral-alisharjeell-buadive.webp",
+      "sfx": "RISE!!",
+      "height": "tall",
+      "godMode": "Going viral (~234★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T14:21:17.784Z",
+      "htmlUrl": "https://github.com/AliSharjeell/BUADive"
+    },
+    {
+      "id": "viral-1515697284",
+      "name": "Trapman",
+      "owner": "colombo-77",
+      "description": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "stars": 1139,
+      "updatedAt": 1798720245000,
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception"
+      ],
+      "cover": "/covers/viral-colombo-77-trapman.webp",
+      "sfx": "FIRE!",
+      "height": "tall",
+      "godMode": "Going viral (~422★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-30T13:30:02.586Z",
+      "htmlUrl": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "id": "viral-1517420558",
+      "name": "game-mechanics-skill",
+      "owner": "luisMDev",
+      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+      "language": "Unknown",
+      "stars": 565,
+      "updatedAt": 1798715579000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-luismdev-game-mechanics-skill.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~373★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-30T23:09:59.643Z",
+      "htmlUrl": "https://github.com/luisMDev/game-mechanics-skill"
+    },
+    {
+      "id": "viral-1516759185",
+      "name": "bleed",
+      "owner": "anomalyco",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "language": "Unknown",
+      "stars": 514,
+      "updatedAt": 1798724577000,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp"
+      ],
+      "cover": "/covers/viral-anomalyco-bleed.webp",
+      "sfx": "VIRAL!!",
+      "height": "tall",
+      "godMode": "Going viral (~263★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-30T23:09:59.643Z",
+      "htmlUrl": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "id": "viral-1519002046",
+      "name": "claude-sift-beacon-evidence",
+      "owner": "DavidBellamy",
+      "description": "Trending open-source repository on GitHub.",
+      "language": "Unknown",
+      "stars": 253,
+      "updatedAt": 1798691903000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-davidbellamy-claude-sift-beacon-evidence.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~506★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-31T13:44:58.409Z",
+      "htmlUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "id": "viral-1517316953",
+      "name": "data-broker-opt-out-skill",
+      "owner": "ghostayame",
+      "description": "A Claude skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out. ",
+      "language": "Unknown",
+      "stars": 312,
+      "updatedAt": 1798590872000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-ghostayame-data-broker-opt-out-skill.webp",
+      "sfx": "VIRAL!!",
+      "height": "medium",
+      "godMode": "Going viral (~194★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-30T23:09:59.643Z",
+      "htmlUrl": "https://github.com/ghostayame/data-broker-opt-out-skill"
     },
     {
       "id": "viral-1518182658",
@@ -267,6 +353,29 @@
       "htmlUrl": "https://github.com/garden-36/cyberpulse-cli"
     },
     {
+      "id": "viral-1516403733",
+      "name": "gflow4ai",
+      "owner": "andrew-babo",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2146,
+      "updatedAt": 1798541941000,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app"
+      ],
+      "cover": "/covers/viral-andrew-babo-gflow4ai.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~991★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T14:21:17.784Z",
+      "htmlUrl": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
       "id": "viral-1516759185",
       "name": "bleed",
       "owner": "R44VC0RP",
@@ -290,73 +399,67 @@
       "htmlUrl": "https://github.com/R44VC0RP/bleed"
     },
     {
-      "id": "viral-1510296720",
-      "name": "OpenFactory",
-      "owner": "AgentlyLabs",
-      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "language": "JavaScript",
-      "stars": 1374,
-      "updatedAt": 1798685280000,
+      "id": "viral-1503106147",
+      "name": "3uFPSync",
+      "owner": "khanhduytran0",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stars": 2279,
+      "updatedAt": 1797676245000,
       "topics": [
-        "agents-md",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "software-factory"
+        "trending",
+        "github"
       ],
-      "cover": "/covers/viral-agentlylabs-openfactory.webp",
-      "sfx": "ZOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~210★/day). Pin it before your AI stack falls behind.",
+      "cover": "/covers/viral-khanhduytran0-3ufpsync.webp",
+      "sfx": "BOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~188★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-28T15:18:05.597Z",
-      "htmlUrl": "https://github.com/AgentlyLabs/OpenFactory"
+      "spottedAt": "2026-12-29T22:58:46.612Z",
+      "htmlUrl": "https://github.com/khanhduytran0/3uFPSync"
     },
     {
-      "id": "viral-1511521243",
-      "name": "BUADive",
-      "owner": "AliSharjeell",
-      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "language": "Rust",
-      "stars": 1326,
-      "updatedAt": 1798685650000,
-      "topics": [
-        "ai-agent",
-        "computer-use",
-        "computer-vision",
-        "desktop-automation",
-        "local-first"
-      ],
-      "cover": "/covers/viral-alisharjeell-buadive.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~239★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T14:21:17.784Z",
-      "htmlUrl": "https://github.com/AliSharjeell/BUADive"
-    },
-    {
-      "id": "viral-1516403733",
-      "name": "gflow4ai",
-      "owner": "andrew-babo",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "id": "viral-1516714118",
+      "name": "Atelier-Canvas",
+      "owner": "zhengxinlan1995-code",
+      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
       "language": "TypeScript",
-      "stars": 2134,
-      "updatedAt": 1798541941000,
+      "stars": 166,
+      "updatedAt": 1798642131000,
       "topics": [
-        "ai-agents",
-        "chatgpt",
-        "claude",
-        "cursor",
-        "desktop-app"
+        "ai",
+        "canvas",
+        "creative-tools",
+        "image-generation",
+        "infinite-canvas"
       ],
-      "cover": "/covers/viral-andrew-babo-gflow4ai.webp",
-      "sfx": "ZOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~1194★/day). Pin it before your AI stack falls behind.",
+      "cover": "/covers/viral-zhengxinlan1995-code-atelier-canvas.webp",
+      "sfx": "BANG!",
+      "height": "medium",
+      "godMode": "Going viral (~199★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-29T14:21:17.784Z",
-      "htmlUrl": "https://github.com/andrew-babo/gflow4ai"
+      "spottedAt": "2026-12-30T04:28:16.197Z",
+      "htmlUrl": "https://github.com/zhengxinlan1995-code/Atelier-Canvas"
+    },
+    {
+      "id": "viral-1515953000",
+      "name": "better-microcopy",
+      "owner": "rileycx",
+      "description": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+      "language": "Python",
+      "stars": 365,
+      "updatedAt": 1798511855000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-rileycx-better-microcopy.webp",
+      "sfx": "BOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~187★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T22:58:46.612Z",
+      "htmlUrl": "https://github.com/rileycx/better-microcopy"
     },
     {
       "id": "viral-1516562332",
@@ -405,27 +508,27 @@
       "htmlUrl": "https://github.com/elsyegvirre/TokenPulse"
     },
     {
-      "id": "viral-1516714118",
-      "name": "Atelier-Canvas",
-      "owner": "zhengxinlan1995-code",
-      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
-      "language": "TypeScript",
-      "stars": 148,
-      "updatedAt": 1798642131000,
+      "id": "viral-1516410246",
+      "name": "claw-shield",
+      "owner": "elsyegvirre",
+      "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+      "language": "Unknown",
+      "stars": 163,
+      "updatedAt": 1798538789000,
       "topics": [
-        "ai",
-        "canvas",
-        "creative-tools",
-        "image-generation",
-        "infinite-canvas"
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "llm",
+        "sandbox"
       ],
-      "cover": "/covers/viral-zhengxinlan1995-code-atelier-canvas.webp",
+      "cover": "/covers/viral-elsyegvirre-claw-shield.webp",
       "sfx": "BANG!",
-      "height": "medium",
-      "godMode": "Going viral (~199★/day). Pin it before your AI stack falls behind.",
+      "height": "tall",
+      "godMode": "Going viral (~207★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-30T04:28:16.197Z",
-      "htmlUrl": "https://github.com/zhengxinlan1995-code/Atelier-Canvas"
+      "spottedAt": "2026-12-29T22:58:46.612Z",
+      "htmlUrl": "https://github.com/elsyegvirre/claw-shield"
     },
     {
       "id": "viral-1508117110",
@@ -433,8 +536,8 @@
       "owner": "LiteLoaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript",
-      "stars": 3416,
-      "updatedAt": 1798646127000,
+      "stars": 3496,
+      "updatedAt": 1798722257000,
       "topics": [
         "anthropic",
         "anthropic-claude",
@@ -443,12 +546,58 @@
         "network"
       ],
       "cover": "/covers/viral-liteloadercc-liteloadercc.webp",
-      "sfx": "HOT!!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~427★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~417★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-28T04:09:30.029Z",
       "htmlUrl": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    },
+    {
+      "id": "viral-1510296720",
+      "name": "OpenFactory",
+      "owner": "AgentlyLabs",
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "language": "JavaScript",
+      "stars": 1444,
+      "updatedAt": 1798701729000,
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "cover": "/covers/viral-agentlylabs-openfactory.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~208★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-28T15:18:05.597Z",
+      "htmlUrl": "https://github.com/AgentlyLabs/OpenFactory"
+    },
+    {
+      "id": "viral-1504236714",
+      "name": "superdesk",
+      "owner": "superdesk-one",
+      "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+      "language": "Unknown",
+      "stars": 2051,
+      "updatedAt": 1798549241000,
+      "topics": [
+        "ai-agents",
+        "claude-skills",
+        "crypto",
+        "crypto-screener",
+        "funding-rates"
+      ],
+      "cover": "/covers/viral-superdesk-one-superdesk.webp",
+      "sfx": "HOT!!",
+      "height": "medium",
+      "godMode": "Going viral (~184★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-27T21:45:41.862Z",
+      "htmlUrl": "https://github.com/superdesk-one/superdesk"
     },
     {
       "id": "viral-1514758103",
@@ -456,8 +605,8 @@
       "owner": "farrashaykar",
       "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
       "language": "JavaScript",
-      "stars": 666,
-      "updatedAt": 1798690610000,
+      "stars": 667,
+      "updatedAt": 1798721833000,
       "topics": [
         "agent-skills",
         "ai-writing",
@@ -466,9 +615,9 @@
         "claude-code-plugin"
       ],
       "cover": "/covers/viral-farrashaykar-not-just-x.webp",
-      "sfx": "HOT!!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~230★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~204★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-28T15:18:05.597Z",
       "htmlUrl": "https://github.com/farrashaykar/not-just-x"
@@ -497,29 +646,6 @@
       "htmlUrl": "https://github.com/TiElixir/blender-anything"
     },
     {
-      "id": "viral-1515525498",
-      "name": "openhawk",
-      "owner": "every-app",
-      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
-      "language": "TypeScript",
-      "stars": 629,
-      "updatedAt": 1798606486000,
-      "topics": [
-        "analytics",
-        "cloudflare-workers",
-        "error-tracking",
-        "mcp",
-        "posthog-alternative"
-      ],
-      "cover": "/covers/viral-every-app-openhawk.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~259★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T01:24:40.967Z",
-      "htmlUrl": "https://github.com/every-app/openhawk"
-    },
-    {
       "id": "viral-1515658454",
       "name": "Umber-Finch-check",
       "owner": "LayoutXML",
@@ -543,24 +669,27 @@
       "htmlUrl": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
-      "id": "viral-1515092059",
-      "name": "GunRun",
-      "owner": "deaconblue5",
-      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-      "language": "C++",
-      "stars": 333,
-      "updatedAt": 1798616181000,
+      "id": "viral-1515525498",
+      "name": "openhawk",
+      "owner": "every-app",
+      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "language": "TypeScript",
+      "stars": 643,
+      "updatedAt": 1798606486000,
       "topics": [
-        "trending",
-        "github"
+        "analytics",
+        "cloudflare-workers",
+        "error-tracking",
+        "mcp",
+        "posthog-alternative"
       ],
-      "cover": "/covers/viral-deaconblue5-gunrun.webp",
+      "cover": "/covers/viral-every-app-openhawk.webp",
       "sfx": "BOOM!!",
-      "height": "medium",
-      "godMode": "Going viral (~183★/day). Pin it before your AI stack falls behind.",
+      "height": "tall",
+      "godMode": "Going viral (~229★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-29T01:24:40.967Z",
-      "htmlUrl": "https://github.com/deaconblue5/GunRun"
+      "htmlUrl": "https://github.com/every-app/openhawk"
     },
     {
       "id": "viral-1515187651",
@@ -586,12 +715,55 @@
       "htmlUrl": "https://github.com/HHAKOBIAN/claudus"
     },
     {
+      "id": "viral-1514255713",
+      "name": "nobody",
+      "owner": "EddizEge",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "language": "TypeScript",
+      "stars": 1213,
+      "updatedAt": 1798446002000,
+      "topics": [
+        "claude",
+        "creative-coding",
+        "digital-human",
+        "hair-rendering",
+        "physics-simulation"
+      ],
+      "cover": "/covers/viral-eddizege-nobody.webp",
+      "sfx": "BOOM!!",
+      "height": "tall",
+      "godMode": "Going viral (~327★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-28T04:09:30.029Z",
+      "htmlUrl": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "id": "viral-1515092059",
+      "name": "GunRun",
+      "owner": "deaconblue5",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "language": "C++",
+      "stars": 333,
+      "updatedAt": 1798616181000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-deaconblue5-gunrun.webp",
+      "sfx": "BOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~183★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T01:24:40.967Z",
+      "htmlUrl": "https://github.com/deaconblue5/GunRun"
+    },
+    {
       "id": "viral-1514255185",
       "name": "assemblium",
       "owner": "abedelez",
       "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 ",
       "language": "Assembly",
-      "stars": 457,
+      "stars": 462,
       "updatedAt": 1798499340000,
       "topics": [
         "assembly",
@@ -607,158 +779,6 @@
       "viral": true,
       "spottedAt": "2026-12-29T14:21:17.784Z",
       "htmlUrl": "https://github.com/abedelez/assemblium"
-    },
-    {
-      "id": "viral-1503106147",
-      "name": "3uFPSync",
-      "owner": "khanhduytran0",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python",
-      "stars": 2275,
-      "updatedAt": 1797676245000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-khanhduytran0-3ufpsync.webp",
-      "sfx": "RISE!!",
-      "height": "medium",
-      "godMode": "Going viral (~193★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T22:58:46.612Z",
-      "htmlUrl": "https://github.com/khanhduytran0/3uFPSync"
-    },
-    {
-      "id": "viral-1515953000",
-      "name": "better-microcopy",
-      "owner": "rileycx",
-      "description": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
-      "language": "Python",
-      "stars": 357,
-      "updatedAt": 1798511855000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-rileycx-better-microcopy.webp",
-      "sfx": "BOOM!!",
-      "height": "medium",
-      "godMode": "Going viral (~187★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T22:58:46.612Z",
-      "htmlUrl": "https://github.com/rileycx/better-microcopy"
-    },
-    {
-      "id": "viral-1516410246",
-      "name": "claw-shield",
-      "owner": "elsyegvirre",
-      "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
-      "language": "Unknown",
-      "stars": 163,
-      "updatedAt": 1798538789000,
-      "topics": [
-        "ai-agents",
-        "cli",
-        "developer-tools",
-        "llm",
-        "sandbox"
-      ],
-      "cover": "/covers/viral-elsyegvirre-claw-shield.webp",
-      "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~207★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T22:58:46.612Z",
-      "htmlUrl": "https://github.com/elsyegvirre/claw-shield"
-    },
-    {
-      "id": "viral-1515366222",
-      "name": "Disk-sentinel-cli",
-      "owner": "kathaleenprahm",
-      "description": "Lightweight cross-platform CLI disk health & S.M.A.R.T. sentinel that monitors SSD/NVMe wear levels, temperature anomalies, and predicts drive failure.",
-      "language": "Unknown",
-      "stars": 231,
-      "updatedAt": 1798474025000,
-      "topics": [
-        "disk-health",
-        "hardware-monitoring",
-        "nvme",
-        "smart-monitoring",
-        "ssd"
-      ],
-      "cover": "/covers/viral-kathaleenprahm-disk-sentinel-cli.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~462★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T01:24:40.967Z",
-      "htmlUrl": "https://github.com/kathaleenprahm/Disk-sentinel-cli"
-    },
-    {
-      "id": "viral-1504236714",
-      "name": "superdesk",
-      "owner": "superdesk-one",
-      "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
-      "language": "Unknown",
-      "stars": 2051,
-      "updatedAt": 1798549241000,
-      "topics": [
-        "ai-agents",
-        "claude-skills",
-        "crypto",
-        "crypto-screener",
-        "funding-rates"
-      ],
-      "cover": "/covers/viral-superdesk-one-superdesk.webp",
-      "sfx": "BOOM!!",
-      "height": "medium",
-      "godMode": "Going viral (~190★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-27T21:45:41.862Z",
-      "htmlUrl": "https://github.com/superdesk-one/superdesk"
-    },
-    {
-      "id": "viral-1511618334",
-      "name": "busy-clawd",
-      "owner": "samyin999",
-      "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
-      "language": "TypeScript",
-      "stars": 719,
-      "updatedAt": 1798647872000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-samyin999-busy-clawd.webp",
-      "sfx": "RISE!!",
-      "height": "medium",
-      "godMode": "Going viral (~195★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-27T12:28:08.473Z",
-      "htmlUrl": "https://github.com/samyin999/busy-clawd"
-    },
-    {
-      "id": "viral-1514255713",
-      "name": "nobody",
-      "owner": "EddizEge",
-      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-      "language": "TypeScript",
-      "stars": 1161,
-      "updatedAt": 1798446002000,
-      "topics": [
-        "claude",
-        "creative-coding",
-        "digital-human",
-        "hair-rendering",
-        "physics-simulation"
-      ],
-      "cover": "/covers/viral-eddizege-nobody.webp",
-      "sfx": "VIRAL!!",
-      "height": "tall",
-      "godMode": "Going viral (~349★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-28T04:09:30.029Z",
-      "htmlUrl": "https://github.com/EddizEge/nobody"
     },
     {
       "id": "viral-1499319429",
@@ -779,49 +799,6 @@
       "viral": true,
       "spottedAt": "2026-12-28T04:09:30.029Z",
       "htmlUrl": "https://github.com/SirilLM/siri-llm"
-    },
-    {
-      "id": "viral-1514407892",
-      "name": "albion-security-disclosure",
-      "owner": "AlbionDevTeam",
-      "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
-      "language": "Unknown",
-      "stars": 339,
-      "updatedAt": 1798416782000,
-      "topics": [
-        "trending",
-        "github"
-      ],
-      "cover": "/covers/viral-albiondevteam-albion-security-disclosure.webp",
-      "sfx": "FIRE!",
-      "height": "tall",
-      "godMode": "Going viral (~212★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-28T04:09:30.029Z",
-      "htmlUrl": "https://github.com/AlbionDevTeam/albion-security-disclosure"
-    },
-    {
-      "id": "viral-1515385260",
-      "name": "Sentinel-edr-lite",
-      "owner": "kathaleenprahm",
-      "description": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
-      "language": "Unknown",
-      "stars": 221,
-      "updatedAt": 1798475168000,
-      "topics": [
-        "behavioral-detection",
-        "blue-team",
-        "cybersecurity",
-        "edr",
-        "endpoint-security"
-      ],
-      "cover": "/covers/viral-kathaleenprahm-sentinel-edr-lite.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~442★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-29T01:24:40.967Z",
-      "htmlUrl": "https://github.com/kathaleenprahm/Sentinel-edr-lite"
     },
     {
       "id": "viral-1498042957",
@@ -867,73 +844,90 @@
       "htmlUrl": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027"
     },
     {
-      "id": "viral-1503702522",
-      "name": "pretrain-index",
-      "owner": "Sudhendra",
-      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "language": "TypeScript",
-      "stars": 1842,
-      "updatedAt": 1798480513000,
-      "topics": [
-        "ai-agents",
-        "cloudflare-pages",
-        "foundation-models",
-        "knowledge-base",
-        "llm"
-      ],
-      "cover": "/covers/viral-sudhendra-pretrain-index.webp",
-      "sfx": "BANG!",
-      "height": "medium",
-      "godMode": "Going viral (~172★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-26T21:16:32.391Z",
-      "htmlUrl": "https://github.com/Sudhendra/pretrain-index"
-    },
-    {
-      "id": "viral-1512882431",
-      "name": "-NSFW-AI-Image-Video-Generator",
-      "owner": "User-fpj",
-      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guide",
+      "id": "viral-1514407892",
+      "name": "albion-security-disclosure",
+      "owner": "AlbionDevTeam",
+      "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
       "language": "Unknown",
-      "stars": 3172,
-      "updatedAt": 1798309793000,
+      "stars": 339,
+      "updatedAt": 1798416782000,
       "topics": [
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-image-generator-free"
+        "trending",
+        "github"
       ],
-      "cover": "/covers/viral-user-fpj-nsfw-ai-image-video-generator.webp",
-      "sfx": "BANG!",
+      "cover": "/covers/viral-albiondevteam-albion-security-disclosure.webp",
+      "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~1121★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~212★/day). Pin it before your AI stack falls behind.",
       "viral": true,
-      "spottedAt": "2026-12-26T21:16:32.391Z",
-      "htmlUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+      "spottedAt": "2026-12-28T04:09:30.029Z",
+      "htmlUrl": "https://github.com/AlbionDevTeam/albion-security-disclosure"
     },
     {
-      "id": "viral-1512407918",
-      "name": "QwenDive",
-      "owner": "SSS-Sunshine",
-      "description": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
-      "language": "Python",
-      "stars": 351,
-      "updatedAt": 1798470092000,
+      "id": "viral-1515366222",
+      "name": "Disk-sentinel-cli",
+      "owner": "kathaleenprahm",
+      "description": "Lightweight cross-platform CLI disk health & S.M.A.R.T. sentinel that monitors SSD/NVMe wear levels, temperature anomalies, and predicts drive failure.",
+      "language": "Unknown",
+      "stars": 231,
+      "updatedAt": 1798474025000,
       "topics": [
-        "computer-use-agent",
-        "desktop-agent",
-        "desktop-copilot",
-        "full-duplex",
-        "multimodal"
+        "disk-health",
+        "hardware-monitoring",
+        "nvme",
+        "smart-monitoring",
+        "ssd"
       ],
-      "cover": "/covers/viral-sss-sunshine-qwendive.webp",
-      "sfx": "BOOM!!",
+      "cover": "/covers/viral-kathaleenprahm-disk-sentinel-cli.webp",
+      "sfx": "RISE!!",
+      "height": "tall",
+      "godMode": "Going viral (~462★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T01:24:40.967Z",
+      "htmlUrl": "https://github.com/kathaleenprahm/Disk-sentinel-cli"
+    },
+    {
+      "id": "viral-1515385260",
+      "name": "Sentinel-edr-lite",
+      "owner": "kathaleenprahm",
+      "description": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
+      "language": "Unknown",
+      "stars": 221,
+      "updatedAt": 1798475168000,
+      "topics": [
+        "behavioral-detection",
+        "blue-team",
+        "cybersecurity",
+        "edr",
+        "endpoint-security"
+      ],
+      "cover": "/covers/viral-kathaleenprahm-sentinel-edr-lite.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~442★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-29T01:24:40.967Z",
+      "htmlUrl": "https://github.com/kathaleenprahm/Sentinel-edr-lite"
+    },
+    {
+      "id": "viral-1511618334",
+      "name": "busy-clawd",
+      "owner": "samyin999",
+      "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+      "language": "TypeScript",
+      "stars": 721,
+      "updatedAt": 1798705029000,
+      "topics": [
+        "trending",
+        "github"
+      ],
+      "cover": "/covers/viral-samyin999-busy-clawd.webp",
+      "sfx": "RISE!!",
       "height": "medium",
-      "godMode": "Going viral (~199★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~195★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-27T12:28:08.473Z",
-      "htmlUrl": "https://github.com/SSS-Sunshine/QwenDive"
+      "htmlUrl": "https://github.com/samyin999/busy-clawd"
     },
     {
       "id": "viral-1514087016",
@@ -1007,8 +1001,8 @@
       "owner": "context-dot-dev",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 5597,
-      "updatedAt": 1798686867000,
+      "stars": 5749,
+      "updatedAt": 1798723817000,
       "topics": [
         "automation",
         "blood",
@@ -1017,9 +1011,9 @@
         "headless-browser"
       ],
       "cover": "/covers/viral-context-dot-dev-blood-browser.webp",
-      "sfx": "VIRAL!!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~1066★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~1021★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-26T04:02:14.567Z",
       "htmlUrl": "https://github.com/context-dot-dev/blood-browser"
@@ -1030,7 +1024,7 @@
       "owner": "pingdotgg",
       "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "language": "Python",
-      "stars": 1965,
+      "stars": 2006,
       "updatedAt": 1798678519000,
       "topics": [
         "ai-agents",
@@ -1041,11 +1035,80 @@
       ],
       "cover": "/covers/viral-pingdotgg-t3os.webp",
       "sfx": "BANG!",
-      "height": "tall",
-      "godMode": "Going viral (~200★/day). Pin it before your AI stack falls behind.",
+      "height": "medium",
+      "godMode": "Going viral (~197★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-26T12:14:18.936Z",
       "htmlUrl": "https://github.com/pingdotgg/t3os"
+    },
+    {
+      "id": "viral-1512882431",
+      "name": "-NSFW-AI-Image-Video-Generator",
+      "owner": "User-fpj",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guide",
+      "language": "Unknown",
+      "stars": 3172,
+      "updatedAt": 1798309793000,
+      "topics": [
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free"
+      ],
+      "cover": "/covers/viral-user-fpj-nsfw-ai-image-video-generator.webp",
+      "sfx": "BANG!",
+      "height": "tall",
+      "godMode": "Going viral (~1121★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-26T21:16:32.391Z",
+      "htmlUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "id": "viral-1503702522",
+      "name": "pretrain-index",
+      "owner": "Sudhendra",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "stars": 1844,
+      "updatedAt": 1798480513000,
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm"
+      ],
+      "cover": "/covers/viral-sudhendra-pretrain-index.webp",
+      "sfx": "BANG!",
+      "height": "medium",
+      "godMode": "Going viral (~172★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-26T21:16:32.391Z",
+      "htmlUrl": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "id": "viral-1512407918",
+      "name": "QwenDive",
+      "owner": "SSS-Sunshine",
+      "description": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+      "language": "Python",
+      "stars": 351,
+      "updatedAt": 1798470092000,
+      "topics": [
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-copilot",
+        "full-duplex",
+        "multimodal"
+      ],
+      "cover": "/covers/viral-sss-sunshine-qwendive.webp",
+      "sfx": "BOOM!!",
+      "height": "medium",
+      "godMode": "Going viral (~199★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-27T12:28:08.473Z",
+      "htmlUrl": "https://github.com/SSS-Sunshine/QwenDive"
     },
     {
       "id": "viral-1509859313",
@@ -1095,7 +1158,7 @@
       "owner": "the-shop",
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "language": "Unknown",
-      "stars": 26434,
+      "stars": 26567,
       "updatedAt": 1798455184000,
       "topics": [
         "trending",
@@ -1104,7 +1167,7 @@
       "cover": "/covers/viral-the-shop-mitnc.webp",
       "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~2272★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~2211★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-25T04:05:11.280Z",
       "htmlUrl": "https://github.com/the-shop/mitnc"
@@ -1115,7 +1178,7 @@
       "owner": "Bndrwe",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "language": "Python",
-      "stars": 5278,
+      "stars": 5371,
       "updatedAt": 1798648923000,
       "topics": [
         "3d",
@@ -1125,12 +1188,35 @@
         "llm-tools"
       ],
       "cover": "/covers/viral-bndrwe-bob.webp",
-      "sfx": "BOOM!!",
+      "sfx": "HOT!!",
       "height": "tall",
-      "godMode": "Going viral (~428★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~423★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T22:24:31.537Z",
       "htmlUrl": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "id": "viral-1511545864",
+      "name": "ninjaone-mcp-katalan",
+      "owner": "dilmithjone",
+      "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
+      "language": "HTML",
+      "stars": 132,
+      "updatedAt": 1798717939000,
+      "topics": [
+        "ai-agents",
+        "ai-for-msp",
+        "autotask",
+        "backup",
+        "claude-code"
+      ],
+      "cover": "/covers/viral-dilmithjone-ninjaone-mcp-katalan.webp",
+      "sfx": "HOT!!",
+      "height": "tall",
+      "godMode": "Going viral (~260★/day). Pin it before your AI stack falls behind.",
+      "viral": true,
+      "spottedAt": "2026-12-25T22:22:04.730Z",
+      "htmlUrl": "https://github.com/dilmithjone/ninjaone-mcp-katalan"
     },
     {
       "id": "viral-1502197773",
@@ -1145,9 +1231,9 @@
         "github"
       ],
       "cover": "/covers/viral-taichu-ai-zdtaichu5-1-4b.webp",
-      "sfx": "ZOOM!!",
+      "sfx": "BANG!",
       "height": "tall",
-      "godMode": "Going viral (~280★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~272★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
@@ -1158,7 +1244,7 @@
       "owner": "vunokfertoas",
       "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "language": "Python",
-      "stars": 1969,
+      "stars": 1976,
       "updatedAt": 1798342752000,
       "topics": [
         "ai-jailbreak",
@@ -1170,7 +1256,7 @@
       "cover": "/covers/viral-vunokfertoas-codex-jailbreak.webp",
       "sfx": "FIRE!",
       "height": "tall",
-      "godMode": "Going viral (~213★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~205★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-24T13:01:47.587Z",
       "htmlUrl": "https://github.com/vunokfertoas/codex-jailbreak"
@@ -1204,7 +1290,7 @@
       "owner": "brocketdesign",
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift",
-      "stars": 1752,
+      "stars": 1800,
       "updatedAt": 1798271371000,
       "topics": [
         "cat",
@@ -1214,9 +1300,9 @@
         "swift"
       ],
       "cover": "/covers/viral-brocketdesign-cat-cursor.webp",
-      "sfx": "HOT!!",
+      "sfx": "ZOOM!!",
       "height": "tall",
-      "godMode": "Going viral (~288★/day). Pin it before your AI stack falls behind.",
+      "godMode": "Going viral (~279★/day). Pin it before your AI stack falls behind.",
       "viral": true,
       "spottedAt": "2026-12-25T12:54:39.643Z",
       "htmlUrl": "https://github.com/brocketdesign/cat-cursor"
@@ -1227,7 +1313,7 @@
       "owner": "adaptyteam",
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "language": "Python",
-      "stars": 1281,
+      "stars": 1282,
       "updatedAt": 1798144506000,
       "topics": [
         "claude-code",
@@ -1243,97 +1329,6 @@
       "viral": true,
       "spottedAt": "2026-12-24T22:24:31.537Z",
       "htmlUrl": "https://github.com/adaptyteam/paywall-expert"
-    },
-    {
-      "id": "viral-1503565304",
-      "name": "opentick",
-      "owner": "RitOnchain",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "language": "HTML",
-      "stars": 1832,
-      "updatedAt": 1797762441000,
-      "topics": [
-        "anthropic",
-        "rattle",
-        "self-hosted",
-        "tradingview-alternative"
-      ],
-      "cover": "/covers/viral-ritonchain-opentick.webp",
-      "sfx": "VIRAL!!",
-      "height": "medium",
-      "godMode": "Going viral (~168★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-24T22:24:31.537Z",
-      "htmlUrl": "https://github.com/RitOnchain/opentick"
-    },
-    {
-      "id": "viral-1511547578",
-      "name": "clickup-full-bajaren",
-      "owner": "moysesinsan23",
-      "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
-      "language": "HTML",
-      "stars": 133,
-      "updatedAt": 1798680311000,
-      "topics": [
-        "ai",
-        "artificial-intelligence",
-        "claude-code",
-        "claude-duet",
-        "clickup"
-      ],
-      "cover": "/covers/viral-moysesinsan23-clickup-full-bajaren.webp",
-      "sfx": "BOOM!!",
-      "height": "tall",
-      "godMode": "Going viral (~261★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-25T22:22:04.730Z",
-      "htmlUrl": "https://github.com/moysesinsan23/clickup-full-bajaren"
-    },
-    {
-      "id": "viral-1511545864",
-      "name": "ninjaone-mcp-katalan",
-      "owner": "dilmithjone",
-      "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
-      "language": "HTML",
-      "stars": 132,
-      "updatedAt": 1798687334000,
-      "topics": [
-        "ai-agents",
-        "ai-for-msp",
-        "autotask",
-        "backup",
-        "claude-code"
-      ],
-      "cover": "/covers/viral-dilmithjone-ninjaone-mcp-katalan.webp",
-      "sfx": "HOT!!",
-      "height": "tall",
-      "godMode": "Going viral (~260★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-25T22:22:04.730Z",
-      "htmlUrl": "https://github.com/dilmithjone/ninjaone-mcp-katalan"
-    },
-    {
-      "id": "viral-1510687439",
-      "name": "magic-scraper",
-      "owner": "Abomination81",
-      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "language": "Python",
-      "stars": 637,
-      "updatedAt": 1798151181000,
-      "topics": [
-        "cli",
-        "csv",
-        "data-extraction",
-        "json",
-        "mcp-server"
-      ],
-      "cover": "/covers/viral-abomination81-magic-scraper.webp",
-      "sfx": "RISE!!",
-      "height": "tall",
-      "godMode": "Going viral (~201★/day). Pin it before your AI stack falls behind.",
-      "viral": true,
-      "spottedAt": "2026-12-25T12:54:39.643Z",
-      "htmlUrl": "https://github.com/Abomination81/magic-scraper"
     }
   ]
 }
